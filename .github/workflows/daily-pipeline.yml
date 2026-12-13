@@ -1,0 +1,37 @@
+name: Senhor Curioso daily pipeline
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 11 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: senhor-curioso-daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  foundation-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm install
+      - name: Type check
+        run: npm run check
+      - name: Run safe dry-run
+        run: npm start
+        env:
+          DRY_RUN: "true"
+          PUBLISH_MODE: "auto"
+          CHANNEL_NAME: "Senhor Curioso"
+          VIDEO_TARGET_SECONDS: "35"
