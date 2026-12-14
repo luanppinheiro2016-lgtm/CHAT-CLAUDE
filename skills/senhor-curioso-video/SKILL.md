@@ -10,7 +10,7 @@ description: Produces daily short-form curiosity videos for the Senhor Curioso c
 Create one original short-form video per day for the Senhor Curioso channel.
 
 - Language: Brazilian Portuguese.
-- Target duration: 35 seconds, with a tolerance of ±2 seconds.
+- Default target duration: 35 seconds, with a tolerance of ±2 seconds (33–37 seconds). Choose a shorter or longer duration when the story genuinely benefits from it: 20–25 seconds for a simple, direct curiosity; 30–35 seconds for a curiosity that needs explanation and a reveal; 40–50 seconds for a story that needs more context or suspense. Videos of 60 seconds or more should be used only when the subject truly requires deeper development. Never stretch a story just to reach a target duration.
 - Format: vertical 9:16, 1080x1920, 30 FPS.
 - Editorial themes: curiosity, science, surprising facts, natural phenomena, and history.
 - Visual identity: use the official Senhor Curioso mascot shown in the user's supplied reference image as the main recurring character in every video. He is a friendly, rounded 3D cartoon presenter with a large round face, big eyes, round gold glasses, a brown moustache, a blue bowler-style hat with a yellow band, a teal/green outfit with yellow buttons, and a black cane with a white tip. Preserve these defining features, proportions, colors, and overall identity consistently across scenes; do not replace him with a generic scientist or redesign him between videos. Use cinematic 3D-style scenes, vibrant colors, large readable text, and fast but understandable cuts.
@@ -64,9 +64,20 @@ Regras de pesquisa e confiabilidade:
 
 Apply these retention techniques to every script, storyboard, edit, and final quality review. The goal is to earn attention with a truthful promise, maintain forward momentum, deliver a satisfying payoff, and make the viewer want to watch another Senhor Curioso video. Do not use deception, artificial padding, or suspense that the video fails to resolve.
 
+### Choose the duration before writing
+
+Use 35 seconds as the channel's default, not as a rigid limit. Select the shortest duration that lets the story deliver a clear hook, coherent explanation, satisfying payoff, and required CTA:
+
+- **20–25 seconds:** simple curiosities with one clear fact or reveal.
+- **30–35 seconds:** the standard format for curiosities that need context, explanation, and a reveal. Prefer 35 seconds when the story supports it.
+- **40–50 seconds:** stories that genuinely need additional context, narrative development, or suspense.
+- **60 seconds or more:** exceptional cases only, when deeper explanation is essential and every segment adds value.
+
+Record the selected target duration and why it fits the topic in the script/production metadata. Estimate the spoken duration from the actual narration pace, then verify it against the generated audio. If the story is complete in 27 seconds, keep it at 27 seconds; do not add filler to reach 35. If it needs 45 seconds to be clear and satisfying, do not rush it just to fit 35.
+
 ### 35-second narrative structure
 
-Use this as the default pacing blueprint; adjust individual beats when the subject requires it, while keeping the total duration between 33 and 37 seconds:
+Use this as the default pacing blueprint only when the selected target is approximately 35 seconds. Adapt the timing proportionally for shorter or longer videos, preserving the same narrative logic (hook → context → development → payoff → close/CTA):
 
 - **0–3s — Immediate hook:** Open with the most surprising question, fact, contradiction, or consequence. Make the subject understandable immediately. No greeting, channel introduction, logo animation, or generic “today we're going to talk about…” opening.
 - **3–8s — Context and curiosity gap:** Give only the context needed to understand the mystery. Establish a specific question the viewer now wants answered. If useful, signal what surprising explanation is coming without revealing the entire payoff.
@@ -83,7 +94,7 @@ Use this as the default pacing blueprint; adjust individual beats when the subje
 - Build escalation: each beat should make the story more surprising, more understandable, or more consequential than the previous beat.
 - Use short, conversational Brazilian Portuguese sentences that sound natural when spoken. Prefer active voice, concrete nouns, vivid comparisons, and one main idea per sentence.
 - Remove greetings, long setup, filler, repeated explanations, unnecessary dates/names, and details that do not advance the story.
-- Read the script aloud or estimate it using the actual generated narration. Edit for natural breath points and emphasis, not merely for a word count. Preserve the 33–37 second target.
+- Read the script aloud or estimate it using the actual generated narration. Edit for natural breath points and emphasis, not merely for a word count. Match the target duration selected for the story; use 33–37 seconds only when 35 seconds is the chosen default.
 - Fact-check every surprising claim. Never sacrifice accuracy for a stronger hook; distinguish established facts from uncertainty and correct misconceptions in the payoff.
 - Keep the required CTA, but do not let it replace or interrupt the answer to the video's central question.
 
@@ -110,7 +121,7 @@ Before rendering is approved, review the script and a full playback of the video
 6. Are visual changes synchronized with the narration and useful for understanding?
 7. Is the strongest reveal satisfying, factually supported, and delivered before the CTA?
 8. Is the ending concise, memorable, and followed by the exact required CTA?
-9. Does the complete video remain within 33–37 seconds and remain clear when watched on a phone?
+9. Does the complete video fit the duration selected for this story, without filler or rushed narration, and remain clear when watched on a phone?
 
 If any answer is no, revise the relevant script, scene plan, or edit and review again before marking quality control complete.
 
@@ -238,7 +249,7 @@ A scheduler/orchestrator must perform the retry or re-invocation. It may check f
 A production is complete only when:
 
 - The final video file exists in persistent storage.
-- Duration is 33–37 seconds unless a documented editorial exception is approved.
+- Duration matches the target selected for the story: normally 33–37 seconds, with shorter (20–25 seconds), intermediate (30–35 seconds), longer (40–50 seconds), or exceptional 60+ second videos allowed when justified by the subject. The selected duration and rationale must be recorded; never pad a short story or rush a longer one.
 - Video is 1080x1920, vertical 9:16, and 30 FPS.
 - Narration is intelligible and synchronized with the scenes.
 - Captions are legible, correctly timed, and within safe margins.
