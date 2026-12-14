@@ -161,6 +161,44 @@ Implementation rules:
 - Do not claim the generated audio sounds a particular way until the audio has actually been generated and reviewed.
 - Store the voice ID and narration settings in the production metadata so a resumed run uses the same voice.
 
+## Visual quality standard — polished, detailed, never overly simplistic
+
+Every video must look thoughtfully produced, with a balanced level of visual detail: clearly above a basic/slideshow result, but not overloaded with unnecessary complexity. Aim for a cohesive, polished 3D explainer style.
+
+- Build scenes with enough environmental detail, depth, and visual context to support the narration. Avoid empty backgrounds unless the story specifically calls for them.
+- Use well-shaped, rounded, natural-looking objects with clean geometry and believable proportions. Avoid crude, blocky, unfinished, or accidentally square-looking models.
+- Give objects consistent materials, restrained textures, clean edges, and appropriate highlights and soft shadows. Use balanced lighting, readable contrast, and a coherent color palette.
+- Use simple, attractive animated graphics and infographics when they clarify the idea. Keep labels concise, legible on a phone, and correctly placed.
+- Use smooth, intentional animation and camera movement. Objects should have convincing weight, contact, and movement; avoid abrupt, robotic, or meaningless motion.
+- Compose each shot deliberately: clear subject hierarchy, useful negative space, safe margins, and no accidental overlap or visual clutter.
+- Match the amount of detail to the scene's importance and the selected video duration. Do not spend effort on decorative detail that does not improve understanding or visual quality.
+- Keep the official mascot's canonical design unchanged. Visual polish must never alter the character identity.
+
+For each scene, the production plan should briefly specify the main subject/action, environment, camera/framing, important graphic elements, lighting/mood, and transition. Be specific enough to guide production, without writing unnecessarily long prompts.
+
+## Mandatory frame-by-frame visual inspection and correction
+
+After the first complete render, Claude must perform a dedicated visual quality-control pass on the actual rendered video before it can be approved or published. Do not rely only on the script, prompts, source composition, or a successful render command.
+
+1. Extract the rendered video into frames with timestamps. Inspect the entire video from beginning to end. Review every frame when the available tools and time allow; otherwise use dense, overlapping frame sampling plus targeted inspection around every detected or suspected issue. Never claim that every frame was inspected if only samples were reviewed.
+2. Inspect the frames in sequence, not as unrelated still images. Check continuity of the character, objects, positions, motion, lighting, and scene transitions.
+3. Look specifically for visual defects, including:
+   - Floating or disconnected body parts (for example, an arm or hand appearing to float against or inside the character's body).
+   - Limbs or props passing through the body, missing contact points, broken joints, extra or missing fingers/limbs, distorted anatomy, or unnatural poses.
+   - The mascot's face, glasses, moustache, hat, outfit, colors, proportions, or cane changing between frames or shots.
+   - Objects appearing, disappearing, duplicating, deforming, changing shape, or jumping position without a story-driven reason.
+   - Intersections, clipping, penetration, incorrect shadows, inconsistent reflections, flicker, jitter, ghosting, blur, low-resolution details, or unstable textures.
+   - Text, captions, charts, or graphics that are misspelled, unreadable, cut off, incorrectly aligned, or covering important subjects.
+   - Bad composition, awkward camera framing, abrupt transitions, visual clutter, and elements outside the vertical mobile-safe area.
+   - Mismatch between the narration and what is shown, including graphics that communicate an incorrect fact.
+4. Record each issue with its timestamp/frame range, a short description, severity, and the scene or asset responsible. Prioritize identity/anatomy errors, factual visual errors, and prominent continuity defects.
+5. Correct the underlying source whenever possible (scene prompt, animation, rig, asset, compositing, timing, camera, graphic, or render settings). Do not merely hide a structural defect with a crop or effect if the source can be fixed.
+6. Re-render the affected scene or full video as needed. Then inspect the corrected frames again and verify that the fix did not introduce a new defect elsewhere. Repeat the inspect → correct → render → inspect cycle until no critical or major visual defects remain.
+7. Perform a final full-video playback with audio after visual corrections. Confirm narration synchronization, captions, transitions, pacing, and the required CTA.
+8. Save the inspection report and correction history alongside the production artifacts. Include inspected frame count or sampling method, timestamps of issues, fixes applied, and final result.
+
+If the tools available in the execution environment cannot extract, inspect, or correct rendered frames, do not pretend this quality-control pass happened. Pause approval, state the exact limitation, and request or configure a suitable video/frame inspection workflow. A video is not production-ready merely because it rendered successfully.
+
 ## Work in small, resumable stages
 
 Process the video as a sequence of independently checkpointed stages:
@@ -255,6 +293,7 @@ A production is complete only when:
 - Captions are legible, correctly timed, and within safe margins.
 - The required call to action is present.
 - The final file passes a playback/technical validation.
+- The rendered video has completed the mandatory visual frame-inspection and correction cycle; no critical or major visual defects remain, and the inspection report is saved.
 - `progress.json` is updated to `status: "completed"` and lists the final artifact path.
 
 If any criterion fails, keep the production open and resume from the relevant stage.
