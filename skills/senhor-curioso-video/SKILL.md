@@ -187,6 +187,8 @@ After the first complete render, Claude must perform a dedicated visual quality-
    - Limbs or props passing through the body, missing contact points, broken joints, extra or missing fingers/limbs, distorted anatomy, or unnatural poses.
    - The mascot's face, glasses, moustache, hat, outfit, colors, proportions, or cane changing between frames or shots.
    - Objects appearing, disappearing, duplicating, deforming, changing shape, or jumping position without a story-driven reason.
+   - Objects, props, furniture, scenery elements, particles, labels, or graphic components floating without visible support or a deliberate explanation; objects that should rest on a surface but hover above it, sink into it, slide without contact, or cast shadows inconsistent with their position.
+   - Missing or incorrect physical relationships: no visible attachment where one is required, gaps at contact points, incorrect scale or perspective, unstable placement, objects passing through one another, or movement that ignores gravity, inertia, collision, or the scene's established spatial layout.
    - Intersections, clipping, penetration, incorrect shadows, inconsistent reflections, flicker, jitter, ghosting, blur, low-resolution details, or unstable textures.
    - Text, captions, charts, or graphics that are misspelled, unreadable, cut off, incorrectly aligned, or covering important subjects.
    - Bad composition, awkward camera framing, abrupt transitions, visual clutter, and elements outside the vertical mobile-safe area.
