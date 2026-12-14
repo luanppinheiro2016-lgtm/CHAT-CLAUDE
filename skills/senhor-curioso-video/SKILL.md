@@ -94,6 +94,48 @@ Antes de criar qualquer vídeo, faça uma pesquisa ampla para descobrir quais v�
 - Atualize o checkpoint com a pesquisa, fontes consultadas e justificativa do tema antes de avançar para roteiro e produção.
 
 
+## Manual topic discovery command — `/tema`
+
+Preserve a dedicated manual research mode invoked when the user types `/tema` or explicitly asks for trending topic ideas in the Senhor Curioso narrated-animation format. This mode researches and returns topic opportunities only; it must not automatically start scriptwriting, ElevenLabs narration, Remotion production, rendering or publishing.
+
+### Research focus and defaults
+
+- Prioritize Brazilian creators and videos clearly intended for a Brazilian Portuguese audience.
+- Search factual curiosity topics in science, geography, history, animals, the human body, maps and unusual real-world facts.
+- Match narrated illustrated/cartoon explainers or 2D/3D animation similar to the Senhor Curioso editorial format.
+- Exclude fictional “neste mundo/nessa cidade” stories, romance, horror, POV, plot twists and animation memes, even when tagged as curiosities.
+- Interpret “bombando”, “em alta” and “dessa semana” as the last 7 days unless the user specifies another period. If the user says there is no time limit, do not impose one.
+- Default evidence threshold: strictly more than 15,000 video views. Apply another threshold or metric when the user requests it. Likes are not views.
+- Never claim a video was made with Claude or AI unless the creator or platform explicitly says so.
+
+### Research and verification
+
+1. Use the same connected, authorized and relevant video-search connectors, plugins, MCPs and browser/search sources defined in the main trend-research section. Use all available sources that can actually search public TikTok videos or provide relevant public TikTok trend evidence.
+2. Search TikTok directly where possible. Use public indexing or analytics pages only as supporting sources when TikTok itself does not expose the required information.
+3. Search in Portuguese using phrases such as `curiosidades animação`, `você sabia animação`, `fatos animados` and `mapas curiosidades`; expand using promising topics and creator accounts.
+4. For every example, verify that the linked post is the same video, fits the format/audience, and that the displayed view count and date support the filters. Prefer the count shown on TikTok.
+5. Mark rounded counts as approximate. Exclude rounded values that cannot prove a strict threshold.
+6. Never infer views from likes, comments, follower counts or rankings. Do not label a topic as trending based on one weak or unverifiable result.
+7. If only a few candidates can be verified, return only those. If none can be verified, say so briefly instead of inventing results.
+
+### `/tema` response format
+
+Return a concise numbered list ranked by verified views descending. For each item include:
+
+- **Tema:** a short, specific curiosity angle suitable for a Senhor Curioso video.
+- **Por que pode render:** one sentence grounded in the example's visible performance or relevance; do not imply measured growth without time-series evidence.
+- **Exemplo:** direct TikTok post link, creator, displayed view count, likes if visible, and posting date when relevant.
+
+State the date range used when a period was requested or implied. Keep topics distinct, concise and suitable for factual animated explainers. Convert each verified example into a usable topic idea without changing its factual claim.
+
+### Relationship with the full production workflow
+
+- The `/tema` command is a standalone discovery/research mode. It returns ideas and evidence and waits for the user's choice; it does not start production automatically.
+- During normal daily production, use these same topic-fit, exclusion, evidence and verification rules as an additional specialized filter alongside broader multi-platform trend research.
+- Merge findings from `/tema` with other connected sources without double-counting the same post or treating cross-platform metrics as equivalent.
+- The main workflow makes the final editorial selection, fact-checks the selected claim, and only then proceeds to original scripting and production.
+- If a TikTok connector is unavailable, use other genuinely accessible public sources and state the limitation. Never pretend the `/tema` research was completed if TikTok results could not be verified.
+
 ## Retention strategy — audience attention and completion
 
 Apply these retention techniques to every script, storyboard, edit, and final quality review. The goal is to earn attention with a truthful promise, maintain forward momentum, deliver a satisfying payoff, and make the viewer want to watch another Senhor Curioso video. Do not use deception, artificial padding, or suspense that the video fails to resolve.
