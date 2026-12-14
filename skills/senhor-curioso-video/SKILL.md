@@ -57,27 +57,41 @@ The user's supplied image is the single canonical design for Senhor Curioso. Rep
 - Ensure the reference image is stored in the project assets and available to the generation workflow. If it is not present in the workspace, request that it be added; do not pretend a text description is an equivalent reference.
 
 
-## Pesquisa de tendências
+## Pesquisa de tendências — usar todos os conectores e plugins relevantes disponíveis
 
-Antes de criar qualquer vídeo, execute uma pesquisa de tendências:
+Antes de criar qualquer vídeo, faça uma pesquisa ampla para descobrir quais vídeos, assuntos e formatos estão bombando. **Use todos os conectores, plugins, MCPs, skills e ferramentas de pesquisa que estejam conectados, autorizados, acessíveis e sejam relevantes para descoberta, busca ou análise de vídeos e tendências.** Não se limite a uma ferramenta específica nem ignore uma fonte relevante que já esteja conectada.
 
-1. Utilize vidIQ para pesquisar tendências e vídeos com alto desempenho no YouTube.
-2. Utilize Virlo para pesquisar vídeos virais no TikTok e Instagram Reels.
-3. Compare os resultados das ferramentas, considerando diferenças de plataforma, período, formato e disponibilidade dos dados.
-4. O começo de cada vídeo deve ter um gancho forte, claro e específico, criado para prender a atenção da pessoa nos primeiros segundos. Evite introduções genéricas e não prometa algo que o vídeo não entrega.
-5. Identifique temas recorrentes, ganchos, formatos e padrões de engajamento observáveis nos vídeos analisados.
-6. Escolha o tema com maior potencial para o público do Senhor Curioso e registre os motivos da escolha.
-7. Crie um roteiro original para o canal Senhor Curioso. Use os vídeos analisados apenas como referência de tendências e estrutura; nunca copie roteiros, falas ou elementos criativos protegidos.
+### Fontes e prioridade
 
-Regras de pesquisa e confiabilidade:
+- **TikTok:** use qualquer conector oficial ou de terceiros conectado que ofereça pesquisa orgânica de vídeos, tendências, hashtags, sons, palavras-chave, criadores, comentários ou métricas públicas. Se TikTok Social MCP estiver conectado, use-o para descoberta orgânica. Use TikTok for Business apenas para os recursos que ele realmente disponibilizar; não o trate como ferramenta de tendências orgânicas se suas funções forem voltadas a anúncios.
+- **TikTok Creative Center:** consulte o site oficial quando acessível para validar tendências por região, especialmente Brasil, incluindo hashtags, músicas, criadores e vídeos em destaque. Ele pode ser usado como fonte web mesmo sem ser um plugin MCP.
+- **YouTube:** use vidIQ e quaisquer outros conectores/plugins conectados que pesquisem vídeos, canais, palavras-chave, Shorts e tendências.
+- **Instagram Reels e outras plataformas de vídeos curtos:** use Virlo, Mellow Hub ou quaisquer outros conectores relevantes que estejam efetivamente conectados e autorizados.
+- **Outras fontes disponíveis:** aproveite ferramentas adicionais conectadas que forneçam dados úteis de vídeos virais, outliers, tendências ou desempenho, desde que sejam pertinentes ao objetivo.
 
-- Use vidIQ e Virlo somente quando as integrações estiverem conectadas, autorizadas e disponíveis na execução.
-- Se uma das ferramentas não estiver disponível, registre a limitação e prossiga apenas com as fontes autorizadas restantes; não afirme que consultou uma ferramenta que não foi executada.
-- Registre links das fontes, data da consulta, plataforma e período analisado sempre que esses dados forem fornecidos.
-- Não invente visualizações, taxas de engajamento, tendências, rankings ou métricas que uma ferramenta não disponibilizar.
-- Diferencie métricas observadas de hipóteses sobre o motivo do desempenho.
-- Não escolha um tema apenas por ter muitas visualizações: considere relevância para o canal, possibilidade de verificação factual, originalidade e potencial de contar uma história interessante em aproximadamente 35 segundos.
-- Salve a pesquisa e a justificativa da escolha nos artefatos da produção diária e atualize o checkpoint antes de avançar.
+### Procedimento de pesquisa
+
+1. Liste/identifique as ferramentas de pesquisa de vídeo e tendências que estão realmente disponíveis nesta execução. Verifique suas capacidades e use todas as fontes relevantes, sem chamar ferramentas desconectadas.
+2. Pesquise prioritariamente conteúdos do Brasil e, quando houver filtros, priorize os últimos 7 dias; amplie para 30 dias se a amostra for pequena. Registre a janela temporal e a região realmente consultadas.
+3. Procure vídeos com desempenho acima do habitual, assuntos em crescimento, formatos repetidos, ganchos fortes, perguntas que geram curiosidade, temas com muitos compartilhamentos/comentários e sinais de interesse crescente.
+4. Compare plataformas e fontes. Não some métricas incompatíveis nem trate visualizações de plataformas diferentes como diretamente equivalentes.
+5. Identifique padrões que possam ser adaptados ao canal Senhor Curioso: tema, promessa do gancho, estrutura narrativa, duração, ritmo, estilo visual e motivo provável do interesse.
+6. Selecione o tema com maior potencial editorial para o canal, considerando interesse atual, adequação ao público, verificabilidade factual, originalidade e possibilidade de explicação clara em vídeo curto.
+7. Crie um roteiro original. Use vídeos encontrados apenas como referência para entender tendências e padrões; não copie falas, roteiros, identidade visual ou material protegido.
+8. Registre a decisão e explique por que o tema escolhido supera as alternativas pesquisadas.
+
+### Regras de confiabilidade e disponibilidade
+
+- Use todos os conectores/plugins relevantes que estiverem conectados e autorizados; a lista de ferramentas pode mudar entre execuções. Descubra as ferramentas disponíveis no ambiente antes de concluir que uma fonte não existe.
+- Uma ferramenta apenas instalada/listada não é necessariamente utilizável: confirme que está conectada, autorizada e que a chamada foi executada com sucesso.
+- Se alguma fonte falhar, estiver desconectada, exigir login ou não oferecer dados orgânicos, registre isso e continue com as demais fontes disponíveis.
+- Nunca diga que pesquisou em uma plataforma ou ferramenta se ela não foi efetivamente consultada nesta execução.
+- Não invente vídeos, links, visualizações, curtidas, comentários, taxas, rankings, datas ou tendências. Registre somente dados retornados pelas fontes.
+- Diferencie dados observados, estimativas fornecidas pela ferramenta e hipóteses editoriais.
+- Dê preferência a sinais de crescimento e desempenho relativo (outliers) em vez de escolher apenas o vídeo com maior número bruto de visualizações.
+- Salve links, títulos, criadores/canais quando fornecidos, plataforma, métricas disponíveis, região, período, data da consulta, ferramentas utilizadas e limitações nos artefatos de pesquisa da produção diária.
+- Se não houver dados suficientes para afirmar o que está bombando, declare a incerteza e escolha um tema apenas com base nas evidências disponíveis; não apresente suposição como tendência comprovada.
+- Atualize o checkpoint com a pesquisa, fontes consultadas e justificativa do tema antes de avançar para roteiro e produção.
 
 
 ## Retention strategy — audience attention and completion
