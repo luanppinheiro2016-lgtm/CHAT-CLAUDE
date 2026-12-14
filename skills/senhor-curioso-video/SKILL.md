@@ -187,6 +187,29 @@ Implementation rules:
 - Keep the voice consistent across videos unless the user explicitly changes it.
 - Store the voice ID, model, language, and narration settings in the production metadata so a resumed run uses the same configuration.
 
+
+## Automatic narration integration — voice must be inside the finished video
+
+Generating narration in ElevenLabs is not the end of the voice stage. Claude must automatically retrieve the generated audio file and integrate it into the video timeline. The finished video must already contain the narration; never deliver a silent video alongside a separate audio file as the final result.
+
+Required workflow:
+
+1. Finish and fact-check the script, then generate the complete narration through the configured ElevenLabs integration using the selected voice ID and `pt-BR` settings.
+2. Retrieve/download the actual generated audio file into the current production folder. Confirm that the file exists, is readable, has non-zero duration, and can be decoded. Record its path, duration, format, voice ID, and generation metadata.
+3. Use the narration audio as the primary audio track in the Remotion composition. Align scene changes, visual actions, captions, and emphasis to the actual narration timing—not only to an estimated script duration.
+4. If Remotion does not produce the final audio/video mux, use FFmpeg to combine the rendered video with the ElevenLabs narration automatically. Preserve the correct start time, synchronization, sample rate, and audio stream. Do not leave the narration as an unreferenced sidecar file.
+5. Add background music and sound effects only when appropriate. Keep them below the narration; use volume automation/ducking where needed so speech remains clear. Do not let music or effects replace, mask, or interrupt the narration.
+6. Export the final video with both video and audio streams. Use a broadly compatible output such as MP4 with H.264 video and AAC audio unless the target platform or project requires another supported format.
+7. Validate the final exported file with FFprobe/FFmpeg: confirm that it contains a video stream and an audio stream, that the audio stream has the expected non-zero duration, and that the total duration and synchronization are correct. Listen to the beginning, middle, and end—or perform a full playback when possible—to check for silence, clipping, missing words, abrupt cuts, or drift.
+8. Run the final visual and audio review on this muxed file, not on a silent intermediate render. Confirm that captions and scene actions match the spoken words and that the required CTA is audible.
+9. Mark the production complete only after the final video containing the narration has passed validation. Save the final muxed file path and the narration source path in the production metadata and checkpoint.
+
+Failure handling:
+- If ElevenLabs generation, audio retrieval, decoding, Remotion audio integration, or FFmpeg muxing fails, stop the dependent stages, preserve valid intermediate files, update the checkpoint, and report the exact blocker.
+- Never silently substitute text-to-speech from another provider, publish a silent render, or claim narration was integrated when the final file has no audio stream.
+- If the narration is longer or shorter than the visual edit, adjust scene timing/edit duration to fit the actual narration naturally. Do not speed up speech unnaturally or truncate the CTA to force a target duration.
+- The ElevenLabs audio file must remain available as a production asset for resuming or re-rendering; do not regenerate it unnecessarily if it is valid and already approved.
+
 ## Visual quality standard — polished, detailed, never overly simplistic
 
 Every video must look thoughtfully produced, with a balanced level of visual detail: clearly above a basic/slideshow result, but not overloaded with unnecessary complexity. Aim for a cohesive, polished 3D explainer style.
