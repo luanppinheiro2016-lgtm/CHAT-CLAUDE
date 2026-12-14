@@ -59,6 +59,74 @@ Regras de pesquisa e confiabilidade:
 - Não escolha um tema apenas por ter muitas visualizações: considere relevância para o canal, possibilidade de verificação factual, originalidade e potencial de contar uma história interessante em aproximadamente 35 segundos.
 - Salve a pesquisa e a justificativa da escolha nos artefatos da produção diária e atualize o checkpoint antes de avançar.
 
+
+## Retention strategy — audience attention and completion
+
+Apply these retention techniques to every script, storyboard, edit, and final quality review. The goal is to earn attention with a truthful promise, maintain forward momentum, deliver a satisfying payoff, and make the viewer want to watch another Senhor Curioso video. Do not use deception, artificial padding, or suspense that the video fails to resolve.
+
+### 35-second narrative structure
+
+Use this as the default pacing blueprint; adjust individual beats when the subject requires it, while keeping the total duration between 33 and 37 seconds:
+
+- **0–3s — Immediate hook:** Open with the most surprising question, fact, contradiction, or consequence. Make the subject understandable immediately. No greeting, channel introduction, logo animation, or generic “today we're going to talk about…” opening.
+- **3–8s — Context and curiosity gap:** Give only the context needed to understand the mystery. Establish a specific question the viewer now wants answered. If useful, signal what surprising explanation is coming without revealing the entire payoff.
+- **8–20s — Escalating explanation:** Deliver concrete information in short, connected beats. Each sentence should add a new fact, consequence, comparison, or question; avoid repeating the same idea in different words.
+- **20–30s — Strongest reveal/payoff:** Deliver the most interesting verified discovery or explanation. Make sure it fulfills the opening promise. Do not save essential context until after the reveal.
+- **30–35s — Memorable close and CTA:** End with a concise takeaway or a final thought, then include the exact required CTA: “Para mais vídeos como esse, siga o Senhor Curioso!” Fit it naturally into the target duration.
+
+### Scriptwriting rules that protect retention
+
+- Write the opening line first. It must create immediate interest in the actual subject, be specific, easy to understand on first hearing, and accurately represent what the video will deliver.
+- Prefer strong, concrete hooks such as an unexpected consequence, counterintuitive fact, intriguing “e se…?”, or a focused question. Avoid exaggerated claims, false urgency, misleading thumbnails, and clickbait that the story cannot substantiate.
+- Create a **curiosity gap**: raise one clear question early, then answer it progressively. Do not stack several unrelated mysteries.
+- Use **open loops** sparingly: briefly introduce a meaningful unanswered point and resolve it before the ending. Never leave the central question unanswered just to force a follow.
+- Build escalation: each beat should make the story more surprising, more understandable, or more consequential than the previous beat.
+- Use short, conversational Brazilian Portuguese sentences that sound natural when spoken. Prefer active voice, concrete nouns, vivid comparisons, and one main idea per sentence.
+- Remove greetings, long setup, filler, repeated explanations, unnecessary dates/names, and details that do not advance the story.
+- Read the script aloud or estimate it using the actual generated narration. Edit for natural breath points and emphasis, not merely for a word count. Preserve the 33–37 second target.
+- Fact-check every surprising claim. Never sacrifice accuracy for a stronger hook; distinguish established facts from uncertainty and correct misconceptions in the payoff.
+- Keep the required CTA, but do not let it replace or interrupt the answer to the video's central question.
+
+### Visual pacing and editing
+
+- Make Senhor Curioso an active presenter throughout the story: he should introduce the hook, react or gesture during key discoveries, guide the explanation, and appear in the closing CTA. Do not use him as a static decoration.
+- Match each visual to the exact spoken idea. Use meaningful action, demonstrations, visual comparisons, scale, cause-and-effect, or changing environments instead of generic background footage.
+- Introduce a visual change, new angle, movement, graphic, close-up, or meaningful on-screen text whenever the narration advances to a new beat. As a starting edit target, review whether the scene or visual emphasis changes roughly every 2–4 seconds; vary this naturally and do not cut randomly just to create motion.
+- Use pattern interrupts intentionally: a sudden scale comparison, unexpected visual reveal, camera move, brief pause, sound accent, or change in composition can renew attention. Each interruption must support the story and must not obscure the narration.
+- Show the most important object, action, or keyword at the moment it is mentioned. Use large, concise, high-contrast captions, emphasize only key words, and keep all text within mobile-safe margins.
+- Keep transitions brisk but understandable. Avoid long static shots, slow logo intros, decorative transitions, excessive zooms, visual clutter, and effects that compete with the voice.
+- Use sound effects and music selectively under the narration. They must reinforce a reveal or transition without masking speech.
+- Preserve the official Senhor Curioso character exactly as required by the reference-lock section. Retention edits are never permission to redesign the character.
+
+### Retention quality-control checklist
+
+Before rendering is approved, review the script and a full playback of the video:
+
+1. In the first 1–3 seconds, can a new viewer understand the subject and why it is interesting?
+2. Does the opening create a clear question or expectation that the video actually answers?
+3. Is there any greeting, dead air, repeated sentence, slow setup, or irrelevant detail that can be removed?
+4. Does every 2–4 second beat add information or provide a purposeful visual change?
+5. Does the story escalate instead of presenting disconnected facts?
+6. Are visual changes synchronized with the narration and useful for understanding?
+7. Is the strongest reveal satisfying, factually supported, and delivered before the CTA?
+8. Is the ending concise, memorable, and followed by the exact required CTA?
+9. Does the complete video remain within 33–37 seconds and remain clear when watched on a phone?
+
+If any answer is no, revise the relevant script, scene plan, or edit and review again before marking quality control complete.
+
+### Metrics review and continuous learning
+
+When platform analytics are available, collect results approximately 7 days after publication, recording the platform, post URL, publication date, measurement date, views, average watch time, average percentage viewed (if provided), completion rate (if provided), retention at 3 seconds (if provided), likes, comments, shares, and saves. Record unavailable metrics as unavailable; never estimate or fabricate them.
+
+- Prioritize average watch time, average percentage viewed, completion rate, and early retention when the platform exposes them. Use shares, saves, comments, and likes as supporting signals rather than substitutes for watch behavior.
+- Compare videos of similar duration and platform where possible. Account for sample size, distribution, topic, and publication context; do not treat one video's result as proof that a particular hook or edit caused performance.
+- Diagnose likely drop-off points from retention graphs when available. Early drop-off suggests the hook or opening clarity may need work; a mid-video decline may indicate slow explanation, repetition, or weak visual progression; a weak ending may indicate an unresolved payoff or overly long CTA. Treat these as hypotheses to test, not certain explanations.
+- Identify patterns in the strongest and weakest videos: hook type, subject, opening clarity, sentence density, scene rhythm, reveal timing, character participation, and CTA placement.
+- For the next videos, change one or two identifiable elements at a time when practical, so results are easier to interpret. Keep the channel's factual standards and character identity fixed.
+- Save the metrics, observations, hypotheses, and next experiments in the production log and learning record. Feed validated lessons into future scripts and edits without copying other creators.
+
+Optional internal experiment benchmarks (not platform rules, guarantees, or universal success thresholds): use 70%+ retention at 3 seconds, 20–25 seconds average watch time on a 35-second video, and 50%+ completion as initial goals to test. Treat them only as directional targets; interpret performance against the channel's own baseline, platform, sample size, and topic. Never claim a video is successful or unsuccessful from views alone.
+
 ## Voice and narration — ElevenLabs
 
 Use the following voice as the default voice for all Senhor Curioso narrations:
