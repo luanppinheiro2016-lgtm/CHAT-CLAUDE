@@ -13,7 +13,7 @@ Create one original short-form video per day for the Senhor Curioso channel.
 - Target duration: 35 seconds, with a tolerance of ±2 seconds.
 - Format: vertical 9:16, 1080x1920, 30 FPS.
 - Editorial themes: curiosity, science, surprising facts, natural phenomena, and history.
-- Visual identity: the recurring Senhor Curioso scientist character, cinematic 3D-style scenes, vibrant colors, large readable text, and fast but understandable cuts.
+- Visual identity: use the official Senhor Curioso mascot shown in the user's supplied reference image as the main recurring character in every video. He is a friendly, rounded 3D cartoon presenter with a large round face, big eyes, round gold glasses, a brown moustache, a blue bowler-style hat with a yellow band, a teal/green outfit with yellow buttons, and a black cane with a white tip. Preserve these defining features, proportions, colors, and overall identity consistently across scenes; do not replace him with a generic scientist or redesign him between videos. Use cinematic 3D-style scenes, vibrant colors, large readable text, and fast but understandable cuts.
 - Required final call to action: “Para mais vídeos como esse, siga o Senhor Curioso!”
 - Do not publish automatically unless the user has explicitly enabled and configured the required official platform integrations and approval settings.
 
@@ -22,6 +22,17 @@ Create one original short-form video per day for the Senhor Curioso channel.
 The intended daily production start is 00:01 in the America/Sao_Paulo time zone.
 
 A scheduler or external orchestrator must trigger the production run. This Skill does not run continuously, wake itself up, or create scheduled executions merely by containing this instruction. The scheduler must use the correct time zone and must invoke an execution environment that has access to the project files and required credentials.
+
+## Official character continuity
+
+Senhor Curioso is the on-screen host and storyteller, not merely a logo or occasional decoration.
+
+- Make him the principal character throughout every video. He should appear in the opening hook whenever the scene allows, guide the viewer through the explanation, and remain visually recognizable in the closing call to action.
+- He is the presenter/narrator who tells the story. Stage his expressions, gestures, cane use, and body language to support the narration and the subject of each scene.
+- Treat the user's supplied character image as the canonical visual reference. If it is available in the project assets, use it as the reference for image/video generation and character consistency.
+- Keep his defining appearance unchanged across shots: blue hat with yellow band, round gold glasses, brown moustache, large expressive eyes, teal/green clothing with yellow buttons, and black cane with a white tip.
+- Do not substitute another character, change his clothing palette, remove signature accessories, or create a different face between scenes.
+- Backgrounds, props, costumes of secondary characters, and environments may change to fit each story, but Senhor Curioso's identity must remain consistent.
 
 ## Pesquisa de tendências
 
