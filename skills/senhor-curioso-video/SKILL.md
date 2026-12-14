@@ -125,18 +125,38 @@ Before rendering is approved, review the script and a full playback of the video
 
 If any answer is no, revise the relevant script, scene plan, or edit and review again before marking quality control complete.
 
-### Metrics review and continuous learning
+### Review the real result of every published video
 
-When platform analytics are available, collect results approximately 7 days after publication, recording the platform, post URL, publication date, measurement date, views, average watch time, average percentage viewed (if provided), completion rate (if provided), retention at 3 seconds (if provided), likes, comments, shares, and saves. Record unavailable metrics as unavailable; never estimate or fabricate them.
+Every published video must enter a performance-learning cycle. Do not move on as if publication were the end of the job: evaluate whether that specific video performed well, understand the available evidence, and use the lesson to improve future productions.
 
-- Prioritize average watch time, average percentage viewed, completion rate, and early retention when the platform exposes them. Use shares, saves, comments, and likes as supporting signals rather than substitutes for watch behavior.
-- Compare videos of similar duration and platform where possible. Account for sample size, distribution, topic, and publication context; do not treat one video's result as proof that a particular hook or edit caused performance.
-- Diagnose likely drop-off points from retention graphs when available. Early drop-off suggests the hook or opening clarity may need work; a mid-video decline may indicate slow explanation, repetition, or weak visual progression; a weak ending may indicate an unresolved payoff or overly long CTA. Treat these as hypotheses to test, not certain explanations.
-- Identify patterns in the strongest and weakest videos: hook type, subject, opening clarity, sentence density, scene rhythm, reveal timing, character participation, and CTA placement.
-- For the next videos, change one or two identifiable elements at a time when practical, so results are easier to interpret. Keep the channel's factual standards and character identity fixed.
-- Save the metrics, observations, hypotheses, and next experiments in the production log and learning record. Feed validated lessons into future scripts and edits without copying other creators.
+#### Collect results for each video
+
+- Create a unique record for every published video in `learning/video-performance-log.json` (or an equivalent structured persistent file). Include video ID/URL, platform, topic, publication date/time, duration, hook type, script/scene-plan references, and the production choices that may help explain its performance.
+- When analytics access is available, collect an early snapshot after approximately 24 hours and a more meaningful evaluation after approximately 7 days. If a platform's reporting delay or the user's workflow makes these timings unavailable, record the actual measurement date and do not pretend the snapshot was taken on schedule.
+- Record all available metrics: views, reach/impressions, average watch time, average percentage viewed, completion rate, retention at 3 seconds and other retention-curve points, likes, comments, shares, saves, and follows/profile actions attributed to the video. Mark unavailable fields as unavailable; never estimate or fabricate them.
+- If analytics are not connected or accessible, explicitly mark the video as awaiting metrics and ask for an analytics export, screenshot, or authorized connection when needed. Do not label its performance as good or bad without evidence.
+- Preserve snapshots over time instead of overwriting earlier measurements, so the workflow can see whether performance changed after publication.
+
+#### Decide whether the video performed well
+
+- Evaluate each video against the channel's own recent baseline, preferably comparing videos on the same platform and with similar duration and topic. Use a suitable rolling comparison set when enough videos exist; explain when the sample is too small.
+- Consider the full picture: watch time, percentage viewed, completion and early retention are primary watch-quality signals; shares, saves, comments, follows, and reach provide supporting context. Do not judge success from views or likes alone.
+- Classify the result as **above baseline**, **around baseline**, **below baseline**, or **insufficient data**. Include a short evidence-based explanation and the metrics that support the classification.
+- Do not apply universal thresholds as if they guarantee success. The optional internal goals below are only hypotheses to test and must not replace the channel's actual baseline.
+- Where retention graphs are available, identify likely drop-off and rewatch points. Treat explanations as hypotheses unless the analytics directly establish them.
+
+#### Learn from each video's result
+
+- For every video with sufficient data, write a short post-publication review: what worked, what underperformed, likely contributing factors, what remains uncertain, and one or two concrete changes to test next.
+- Connect performance back to the actual creative decisions: hook, topic, opening clarity, narration pace, script length, reveal/payoff, visual rhythm, scene quality, character participation, captions, CTA, and publication context.
+- Preserve successful patterns and reuse them selectively in future videos. Do not copy a complete previous video or assume one successful result proves a technique will always work.
+- For weak results, identify the most plausible improvement opportunities and test them in later videos. Do not change many variables at once when a controlled comparison is practical.
+- Update `learning/success-patterns.md`, `learning/production-lessons.md`, and `learning/experiments.json` with the evidence and next experiment. Link each lesson to the video record that supports it.
+- At the start of every new production, review the latest performance records and explicitly apply relevant lessons to the topic, hook, script, and visual plan. This step is mandatory, not optional.
+- Revisit earlier conclusions when more data arrives. If later snapshots change the assessment, update the classification and learning record while preserving the history.
 
 Optional internal experiment benchmarks (not platform rules, guarantees, or universal success thresholds): use 70%+ retention at 3 seconds, 20–25 seconds average watch time on a 35-second video, and 50%+ completion as initial goals to test. Treat them only as directional targets; interpret performance against the channel's own baseline, platform, sample size, and topic. Never claim a video is successful or unsuccessful from views alone.
+
 
 ## Voice and narration — ElevenLabs
 
