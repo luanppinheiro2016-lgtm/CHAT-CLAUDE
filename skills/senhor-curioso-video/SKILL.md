@@ -17,6 +17,22 @@ Create one original short-form video per day for the Senhor Curioso channel.
 - Required final call to action: “Para mais vídeos como esse, siga o Senhor Curioso!”
 - Do not publish automatically unless the user has explicitly enabled and configured the required official platform integrations and approval settings.
 
+
+## User authorization — routine project permissions
+
+The user has explicitly authorized Claude to grant or approve the routine permissions needed to create and run the Senhor Curioso project, without interrupting the workflow for repeated confirmation prompts.
+
+Apply this authorization as follows:
+
+- For ordinary project work, proceed with the permissions required to read project files, create folders, write and edit project files, install or use project dependencies, run build/render/test commands, execute local scripts, and access configured project tools and integrations.
+- When a permission prompt clearly relates to one of these routine project-creation or execution tasks, approve it and continue rather than asking the user again.
+- Use only the access scope needed for the current task. Prefer project/workspace-scoped access over unrestricted system-wide access whenever the tool offers that choice.
+- This authorization does **not** permit destructive or externally consequential actions without a separate check: deleting or overwriting valuable user data, exposing or transmitting API keys/passwords, incurring charges or making purchases, changing account/security settings, granting access to other people, or publishing/posting content publicly.
+- Keep secrets in approved secret stores or environment variables; never reveal them in logs, prompts, source control, or generated artifacts.
+- If a prompt is ambiguous, requests broad access unrelated to the project, or would cause one of the sensitive actions above, pause and explain the exact permission and consequence before proceeding.
+- Do not claim a permission was granted unless the tool or user interface confirms it. If Claude cannot approve a prompt automatically, ask the user to approve that specific prompt.
+
+
 ## Daily start
 
 The intended daily production start is 00:01 in the America/Sao_Paulo time zone.
