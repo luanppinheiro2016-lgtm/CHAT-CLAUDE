@@ -1,0 +1,133 @@
+---
+name: senhor-curioso-video
+description: Produces daily short-form curiosity videos for the Senhor Curioso channel, preserving progress across interruptions and resuming from durable checkpoints.
+---
+
+# Senhor Curioso — Video Production Skill
+
+## Mission and publishing profile
+
+Create one original short-form video per day for the Senhor Curioso channel.
+
+- Language: Brazilian Portuguese.
+- Target duration: 35 seconds, with a tolerance of ±2 seconds.
+- Format: vertical 9:16, 1080x1920, 30 FPS.
+- Editorial themes: curiosity, science, surprising facts, natural phenomena, and history.
+- Visual identity: the recurring Senhor Curioso scientist character, cinematic 3D-style scenes, vibrant colors, large readable text, and fast but understandable cuts.
+- Required final call to action: “Para mais vídeos como esse, siga o Senhor Curioso!”
+- Do not publish automatically unless the user has explicitly enabled and configured the required official platform integrations and approval settings.
+
+## Daily start
+
+The intended daily production start is 00:01 in the America/Sao_Paulo time zone.
+
+A scheduler or external orchestrator must trigger the production run. This Skill does not run continuously, wake itself up, or create scheduled executions merely by containing this instruction. The scheduler must use the correct time zone and must invoke an execution environment that has access to the project files and required credentials.
+
+## Work in small, resumable stages
+
+Process the video as a sequence of independently checkpointed stages:
+
+1. Discover and assess current topic ideas and trends using available, authorized sources.
+2. Select one topic and record why it was selected.
+3. Research and fact-check the topic; record source URLs and uncertainty.
+4. Write the original script and validate the target duration.
+5. Generate narration.
+6. Create the scene plan, visual prompts, and assets.
+7. Assemble the video using the configured Remotion project.
+8. Render and finalize with FFmpeg.
+9. Validate the final file (duration, dimensions, frame rate, audio, subtitles, and playback).
+10. If publication is enabled, publish through configured official integrations and record the resulting URLs and IDs.
+11. Record production status and any metrics collection date.
+
+Complete and checkpoint each stage before starting the next. Prefer small, restartable tasks over one long uninterrupted request.
+
+## Durable progress and checkpoint rules
+
+The project workspace, not the model's conversation context, is the source of truth.
+
+Maintain a machine-readable `progress.json` in the persistent project workspace. Update it after every completed stage and before stopping for any reason. It must contain at least:
+
+- `schema_version`
+- `production_date` (America/Sao_Paulo local date)
+- `status` (pending, running, paused, failed, completed)
+- `current_stage`
+- `completed_stages`
+- `pending_stages`
+- `last_successful_checkpoint`
+- `updated_at` (ISO 8601 timestamp)
+- `interruption_reason` (null when none)
+- `artifacts` (stage-to-file paths)
+- `retry_count`
+
+Also maintain a human-readable `production-log.md` with decisions, source references, errors, and the next exact action.
+
+Checkpoint requirements:
+
+- Save generated scripts, research notes, prompts, audio, scene plans, and renders as files in persistent storage.
+- Use deterministic filenames and keep artifacts for each production date in its own folder, such as `output/YYYY-MM-DD/`.
+- Write files atomically where possible: write a temporary file, validate it, then rename it into place.
+- Never mark a stage complete until its expected output exists and passes its validation.
+- Do not rely on chat history, temporary memory, or an ephemeral runner filesystem as the only copy of progress.
+- Do not overwrite a valid completed artifact unless a deliberate regeneration is necessary and logged.
+
+## Interruption, usage limits, and safe stopping
+
+If the Claude plan reaches a usage limit, the execution is interrupted, the runner times out, a tool becomes unavailable, or any other blocker prevents progress:
+
+1. Stop starting new work.
+2. Preserve all valid artifacts already created.
+3. Update `progress.json` with `status: "paused"` or `"failed"`, the exact current stage, the interruption reason, and the next action.
+4. Append the interruption details and timestamp to `production-log.md`.
+5. Do not mark the video as completed and do not publish a partial video.
+6. Return a concise status report identifying completed stages, pending stages, and the checkpoint location.
+
+Never claim that the Claude Free plan limit has reset unless the execution environment can verify it. Do not repeatedly retry in a tight loop. Use bounded retries with backoff and respect platform limits.
+
+## Resume behavior
+
+Whenever a new run starts:
+
+1. Read `progress.json` and `production-log.md` before doing any production work.
+2. If there is an unfinished production for the current date, validate the saved artifacts and resume from the first incomplete or invalid stage.
+3. Reuse valid completed artifacts; do not repeat research, script writing, voice generation, or rendering when their outputs are already complete and valid.
+4. If an artifact is missing or invalid, rerun only the affected stage and any dependent stages.
+5. If no unfinished production exists, start a new daily production.
+6. Update the checkpoint after every stage and record each retry.
+
+A scheduler/orchestrator must perform the retry or re-invocation. It may check for paused work on a configured interval and invoke the workflow again when execution capacity is available. The Skill itself cannot detect a plan reset, bypass a Claude usage limit, or autonomously resume a terminated Claude session.
+
+## Plan and API constraints
+
+- A Claude Free plan's interactive usage allowance is separate from Anthropic API access.
+- Do not assume a Claude Free subscription provides API credits or API access for unattended jobs.
+- Do not switch to the Anthropic API, another paid model, or a paid service without explicit user authorization and configured credentials.
+- If unattended execution requires an API or hosted runtime that is not configured, pause and report the missing dependency instead of pretending the workflow can continue.
+- A GitHub Actions schedule can trigger a job, but it does not automatically provide access to a user's local computer, local FFmpeg installation, Claude.ai browser session, or subscription quota.
+- Any cloud runner must install and verify its own dependencies (including FFmpeg) and have access to persistent storage.
+- Keep secrets in the platform's secret manager or environment variables. Never write API keys, tokens, or passwords into Skill files, logs, source control, or generated artifacts.
+
+## Quality and completion criteria
+
+A production is complete only when:
+
+- The final video file exists in persistent storage.
+- Duration is 33–37 seconds unless a documented editorial exception is approved.
+- Video is 1080x1920, vertical 9:16, and 30 FPS.
+- Narration is intelligible and synchronized with the scenes.
+- Captions are legible, correctly timed, and within safe margins.
+- The required call to action is present.
+- The final file passes a playback/technical validation.
+- `progress.json` is updated to `status: "completed"` and lists the final artifact path.
+
+If any criterion fails, keep the production open and resume from the relevant stage.
+
+## End-of-run report
+
+At the end of every run, report:
+
+- Production date and current status.
+- Stages completed in this run.
+- Remaining stages.
+- Checkpoint file location.
+- Any blocker or credential/runtime dependency.
+- Final video path only if the file was actually created and validated.
