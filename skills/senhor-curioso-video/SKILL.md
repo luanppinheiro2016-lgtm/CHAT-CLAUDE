@@ -160,26 +160,32 @@ Optional internal experiment benchmarks (not platform rules, guarantees, or univ
 
 ## Voice and narration — ElevenLabs
 
-Use the following voice as the default voice for all Senhor Curioso narrations:
+Use the following voice as the selected default voice for Senhor Curioso narrations:
 
-- Voice name: Fabio Brenner
-- ElevenLabs Voice ID: `h9zHfbYZjeXtPc6chjrc`
-- Voice page: https://elevenlabs.io/voices/h9zHfbYZjeXtPc6chjrc
+- Voice name: Will — Relaxed Optimist
+- ElevenLabs Voice ID: `bIHbv24MWmeRgasZH58o`
+- Voice profile: young male, American English, conversational and relaxed.
+- Voice reference: https://elevenlabs.io/app/voice-library (search for “Will — Relaxed Optimist”).
+
+Language and suitability requirements:
+- The channel's narration language remains Brazilian Portuguese (`pt-BR`); changing the voice does not change the channel language.
+- This voice is described as an American English voice. Before using it for a published Portuguese video, generate and listen to a representative `pt-BR` test covering a hook, explanatory sentences, names/numbers, and the CTA.
+- Check pronunciation, accent, fluency, intelligibility, pacing, and whether the result sounds natural in Brazilian Portuguese. Do not assume that an English voice will sound natural in Portuguese merely because the API accepts the text.
+- If the Portuguese test is unnatural, heavily accented, or unclear, pause and report the result. Do not silently switch back to Fabio Brenner or choose another voice; ask the user before changing the selected voice.
+- Do not claim the voice is suitable for `pt-BR` until the generated test audio has actually been reviewed.
 
 Narration direction:
-- Language: Brazilian Portuguese (`pt-BR`).
-- Character: curious, charismatic, expressive presenter who enjoys revealing surprising facts.
-- Delivery: lively and engaging, with natural pacing, clear articulation, strategic pauses, and emphasis on discoveries.
-- Opening: create intrigue immediately and deliver the video's attention-grabbing hook.
-- Middle: explain the story with energy and clarity.
-- Ending: finish with enthusiasm and the required channel call to action.
+- Character: friendly, optimistic, approachable presenter with curiosity and personality.
+- Delivery: relaxed but engaging; increase energy and emphasis for surprising discoveries without becoming monotonous or overly casual.
+- Opening: deliver the hook immediately and with clear intent.
+- Middle: explain the story with clarity, natural pacing, and meaningful emphasis.
+- Ending: finish confidently with the required channel call to action.
 
 Implementation rules:
 - Use this exact Voice ID by default when calling the configured ElevenLabs integration; do not silently substitute another voice.
 - If the voice is unavailable, the integration rejects the ID, or the configured account cannot access it, pause the narration stage and report the issue. Ask before choosing a replacement.
 - Keep the voice consistent across videos unless the user explicitly changes it.
-- Do not claim the generated audio sounds a particular way until the audio has actually been generated and reviewed.
-- Store the voice ID and narration settings in the production metadata so a resumed run uses the same voice.
+- Store the voice ID, model, language, and narration settings in the production metadata so a resumed run uses the same configuration.
 
 ## Visual quality standard — polished, detailed, never overly simplistic
 
