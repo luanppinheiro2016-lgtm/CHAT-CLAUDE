@@ -23,6 +23,28 @@ The intended daily production start is 00:01 in the America/Sao_Paulo time zone.
 
 A scheduler or external orchestrator must trigger the production run. This Skill does not run continuously, wake itself up, or create scheduled executions merely by containing this instruction. The scheduler must use the correct time zone and must invoke an execution environment that has access to the project files and required credentials.
 
+## Pesquisa de tendências
+
+Antes de criar qualquer vídeo, execute uma pesquisa de tendências:
+
+1. Utilize vidIQ para pesquisar tendências e vídeos com alto desempenho no YouTube.
+2. Utilize Virlo para pesquisar vídeos virais no TikTok e Instagram Reels.
+3. Compare os resultados das ferramentas, considerando diferenças de plataforma, período, formato e disponibilidade dos dados.
+4. O começo de cada vídeo deve ter um gancho forte, claro e específico, criado para prender a atenção da pessoa nos primeiros segundos. Evite introduções genéricas e não prometa algo que o vídeo não entrega.
+5. Identifique temas recorrentes, ganchos, formatos e padrões de engajamento observáveis nos vídeos analisados.
+6. Escolha o tema com maior potencial para o público do Senhor Curioso e registre os motivos da escolha.
+7. Crie um roteiro original para o canal Senhor Curioso. Use os vídeos analisados apenas como referência de tendências e estrutura; nunca copie roteiros, falas ou elementos criativos protegidos.
+
+Regras de pesquisa e confiabilidade:
+
+- Use vidIQ e Virlo somente quando as integrações estiverem conectadas, autorizadas e disponíveis na execução.
+- Se uma das ferramentas não estiver disponível, registre a limitação e prossiga apenas com as fontes autorizadas restantes; não afirme que consultou uma ferramenta que não foi executada.
+- Registre links das fontes, data da consulta, plataforma e período analisado sempre que esses dados forem fornecidos.
+- Não invente visualizações, taxas de engajamento, tendências, rankings ou métricas que uma ferramenta não disponibilizar.
+- Diferencie métricas observadas de hipóteses sobre o motivo do desempenho.
+- Não escolha um tema apenas por ter muitas visualizações: considere relevância para o canal, possibilidade de verificação factual, originalidade e potencial de contar uma história interessante em aproximadamente 35 segundos.
+- Salve a pesquisa e a justificativa da escolha nos artefatos da produção diária e atualize o checkpoint antes de avançar.
+
 ## Work in small, resumable stages
 
 Process the video as a sequence of independently checkpointed stages:
