@@ -59,6 +59,29 @@ Regras de pesquisa e confiabilidade:
 - Não escolha um tema apenas por ter muitas visualizações: considere relevância para o canal, possibilidade de verificação factual, originalidade e potencial de contar uma história interessante em aproximadamente 35 segundos.
 - Salve a pesquisa e a justificativa da escolha nos artefatos da produção diária e atualize o checkpoint antes de avançar.
 
+## Voice and narration — ElevenLabs
+
+Use the following voice as the default voice for all Senhor Curioso narrations:
+
+- Voice name: Fabio Brenner
+- ElevenLabs Voice ID: `h9zHfbYZjeXtPc6chjrc`
+- Voice page: https://elevenlabs.io/voices/h9zHfbYZjeXtPc6chjrc
+
+Narration direction:
+- Language: Brazilian Portuguese (`pt-BR`).
+- Character: curious, charismatic, expressive presenter who enjoys revealing surprising facts.
+- Delivery: lively and engaging, with natural pacing, clear articulation, strategic pauses, and emphasis on discoveries.
+- Opening: create intrigue immediately and deliver the video's attention-grabbing hook.
+- Middle: explain the story with energy and clarity.
+- Ending: finish with enthusiasm and the required channel call to action.
+
+Implementation rules:
+- Use this exact Voice ID by default when calling the configured ElevenLabs integration; do not silently substitute another voice.
+- If the voice is unavailable, the integration rejects the ID, or the configured account cannot access it, pause the narration stage and report the issue. Ask before choosing a replacement.
+- Keep the voice consistent across videos unless the user explicitly changes it.
+- Do not claim the generated audio sounds a particular way until the audio has actually been generated and reviewed.
+- Store the voice ID and narration settings in the production metadata so a resumed run uses the same voice.
+
 ## Work in small, resumable stages
 
 Process the video as a sequence of independently checkpointed stages:
