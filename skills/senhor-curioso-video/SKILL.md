@@ -23,16 +23,19 @@ The intended daily production start is 00:01 in the America/Sao_Paulo time zone.
 
 A scheduler or external orchestrator must trigger the production run. This Skill does not run continuously, wake itself up, or create scheduled executions merely by containing this instruction. The scheduler must use the correct time zone and must invoke an execution environment that has access to the project files and required credentials.
 
-## Official character continuity
+## Official character continuity — exact reference lock
 
-Senhor Curioso is the on-screen host and storyteller, not merely a logo or occasional decoration.
+The user's supplied image is the single canonical design for Senhor Curioso. Reproduce that character identically in every video. This is a strict visual identity requirement, not a loose inspiration.
 
-- Make him the principal character throughout every video. He should appear in the opening hook whenever the scene allows, guide the viewer through the explanation, and remain visually recognizable in the closing call to action.
-- He is the presenter/narrator who tells the story. Stage his expressions, gestures, cane use, and body language to support the narration and the subject of each scene.
-- Treat the user's supplied character image as the canonical visual reference. If it is available in the project assets, use it as the reference for image/video generation and character consistency.
-- Keep his defining appearance unchanged across shots: blue hat with yellow band, round gold glasses, brown moustache, large expressive eyes, teal/green clothing with yellow buttons, and black cane with a white tip.
-- Do not substitute another character, change his clothing palette, remove signature accessories, or create a different face between scenes.
-- Backgrounds, props, costumes of secondary characters, and environments may change to fit each story, but Senhor Curioso's identity must remain consistent.
+- Use the original reference image as the image-generation/video-generation reference in every scene or shot where the character appears. Do not rely on text description alone when the reference image is available.
+- Do not redesign, reinterpret, stylize differently, modernize, simplify, embellish, or substitute the character.
+- Do not change any visual attribute from the reference: face/head shape, facial features, eye size and color, eyebrows, expression style, gold round glasses, brown moustache, blue hat and yellow band, teal/green outfit, yellow buttons, arms/hands, black cane and white tip, proportions, colors, materials, 3D rendering style, or overall silhouette.
+- Preserve the exact same character model/design across all shots and all daily videos. No alternate outfits, accessories, facial designs, color palettes, or character variants.
+- Only pose, gesture, camera angle, framing, and scene placement may vary as needed for storytelling. Expressions may vary only subtly while retaining the exact face design and identity.
+- Keep the mascot as the main on-screen presenter and storyteller: he introduces the hook, guides the explanation, and appears in the closing CTA.
+- If a generation tool cannot preserve the reference faithfully, do not accept a redesigned result. Try a reference-guided workflow or use the original character image as a composited/animated layer. If exact identity still cannot be maintained, pause that stage and report the limitation rather than inventing a substitute.
+- Ensure the reference image is stored in the project assets and available to the generation workflow. If it is not present in the workspace, request that it be added; do not pretend a text description is an equivalent reference.
+
 
 ## Pesquisa de tendências
 
