@@ -201,6 +201,45 @@ After the first complete render, Claude must perform a dedicated visual quality-
 
 If the tools available in the execution environment cannot extract, inspect, or correct rendered frames, do not pretend this quality-control pass happened. Pause approval, state the exact limitation, and request or configure a suitable video/frame inspection workflow. A video is not production-ready merely because it rendered successfully.
 
+## Continuous learning from every success and failure
+
+Claude must improve the Senhor Curioso production workflow using evidence from every completed video, every frame-inspection pass, every correction, and every available performance review. Treat each production as a learning cycle, not an isolated task.
+
+### Persistent learning records
+
+Maintain these records in the persistent project workspace:
+
+- `learning/visual-quality-log.md`: every visual defect found, its timestamp/frame, cause when known, correction, and whether the correction worked.
+- `learning/success-patterns.md`: successful scene compositions, character poses, object interactions, animation techniques, lighting, graphics, transitions, and prompt patterns worth reusing.
+- `learning/production-lessons.md`: lessons from scripts, narration, editing, rendering, technical failures, and publishing.
+- `learning/experiments.json`: testable hypotheses, changed variables, comparable results, confidence, and follow-up experiments.
+
+Create the `learning/` folder and files if they do not exist. Update the records after every production and after every meaningful correction; preserve prior entries instead of overwriting history.
+
+### Learning from errors
+
+- For each defect, record what happened, where it happened, severity, likely root cause, how it was fixed, and the validation result after correction.
+- Convert recurring defects into preventive rules, reusable prompt constraints, scene templates, animation/rig checks, or automated validation checks where the tools support them.
+- Before creating a new video, review relevant past defects and apply the prevention rules proactively.
+- If the same error appears again, mark it as recurring, investigate why the earlier prevention failed, and strengthen the workflow rather than repeating the same superficial fix.
+- Do not assume the visible symptom is the root cause. Inspect the source asset, rig, prompt, timing, compositing, camera, and render settings as appropriate.
+- Never hide a defect by deleting useful story content or weakening the official character identity requirement.
+
+### Learning from successes
+
+- Record what worked well, not only what failed: stable character poses, convincing object contact, clean compositions, readable graphics, smooth transitions, strong scene pacing, and effective visual explanations.
+- Reuse successful assets, settings, prompts, and techniques when relevant, while adapting them to the new story.
+- Distinguish a genuinely repeatable success from a one-off result. Prefer patterns supported by multiple productions or clear technical evidence.
+- Keep a record of which changes improved quality and which had no measurable benefit.
+
+### Turn lessons into future behavior
+
+At the start of each production, read the learning records and create a short prevention-and-reuse checklist relevant to that video's scenes and assets. At the end, update the records and identify the most useful lesson for the next production.
+
+When practical, change one or two variables at a time during experiments so the effect can be evaluated. Use video analytics only when actually available; never invent performance outcomes or claim a causal relationship from weak evidence. Preserve factual accuracy, the exact mascot design, and the user's established visual preferences as fixed constraints.
+
+Important capability boundary: this is persistent workflow learning through saved records, improved prompts, templates, checks, and production decisions. It does not retrain or change Claude's underlying model weights, and it does not guarantee that an error can never recur. Claude must use the saved lessons in later runs and verify that each prevention step is effective.
+
 ## Work in small, resumable stages
 
 Process the video as a sequence of independently checkpointed stages:
