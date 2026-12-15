@@ -852,3 +852,43 @@ If either reference asset is unavailable to the generation/rendering environment
 ### Reference asset handling
 
 The approved preview generated on 15/12/2026 is available in the originating ChatGPT conversation as `bright_colorful_3d_cartoon_cgi_scene_in_a_kid_fri.png` (1672 × 941). It must be copied into the project repository as `skills/senhor-curioso-video/assets/approved-visual-reference.png` and attached/passed to visual-generation tools as a reference image. The original user-supplied mascot image must also be stored separately as the identity reference. Do not overwrite either reference. If the approved preview has not yet been copied into the repository/runtime, mark the reference-asset setup as BLOCKED rather than claiming it is installed.
+
+
+## Continuous learning from approved video references — visual style evolution
+
+The user wants Claude to become progressively better at reproducing the visual language of the reference videos and images supplied for Senhor Curioso. Treat this as a persistent, evidence-based learning loop for visual direction, not as permission to change the approved identity or style arbitrarily.
+
+### Reference intake and analysis
+
+- Whenever the user adds or approves a reference image, video, scene, frame, or rendered example, inspect it and record its repository path, filename, date, source/context, and whether it is an approved target, a useful example, or a rejected example.
+- For video references, inspect representative frames across the full duration (opening, middle, ending, and important transitions/actions); do not judge the whole video from its thumbnail or a single frame. When possible, inspect motion, camera movement, timing, transitions, character acting, object interaction, lighting changes, and scene continuity.
+- Analyze and describe observable visual properties: character proportions and acting, object design, geometry and silhouette, materials, surface finish, color palette, lighting, shadows, reflections, camera angle/lens/framing, depth, composition, backgrounds, motion, pacing, transitions, and visual effects.
+- Separate reusable style principles from subject-specific content. Learn how a ship, car, planet, room, or other subject is represented without copying the exact composition or treating the subject itself as a permanent style rule.
+- Distinguish direct observations from interpretation or uncertain inference. Never claim to have inspected motion, frames, or details that the available tools could not actually show.
+- Respect copyright: use references to learn general visual techniques and art direction; do not reproduce another creator's exact shots, models, artwork, characters, or distinctive protected compositions.
+
+### Persistent visual learning records
+
+Maintain these project files (create them if missing):
+
+- `learning/visual-reference-library.md`: human-readable catalog of approved, useful, and rejected references, with paths, dates, descriptions, and what each reference teaches.
+- `learning/visual-style-guide.md`: the current consolidated style guide, including stable rules, scene composition, character acting, modeling, materials, lighting, color, camera, animation, and negative constraints.
+- `learning/visual-style-observations.json`: structured observations with reference ID/path, date, category, observation, confidence, evidence/frame or timestamp, status (observed, inferred, uncertain), and whether the lesson is approved for reuse.
+- `learning/visual-experiments-log.md`: production comparisons, what changed, what improved or worsened, and the next controlled experiment.
+
+For each newly analyzed reference, add useful observations to the records and update the consolidated guide only when the evidence supports a reusable lesson. Preserve the history; do not silently erase earlier decisions.
+
+### Applying and improving the style
+
+- Before every new production, read the latest approved visual style guide and the reference library. Build a short style checklist for the specific video.
+- Use the latest user-approved reference as the strongest style authority, while preserving all earlier explicit constraints that remain compatible. If two approved references conflict, do not silently blend incompatible directions: identify the conflict and follow the most recent explicit approval for the relevant property, or ask the user when the intended direction is genuinely unclear.
+- The original mascot identity reference remains authoritative for the character's identity. Approved style references govern rendering, lighting, color, composition, environments, and animation quality. Never let style learning redesign the mascot.
+- Compare generated assets and rendered scenes against the approved references. Identify concrete differences (for example, proportions, gloss, color saturation, lighting, camera distance, movement quality, or background complexity), then make targeted corrections.
+- After rendering, inspect representative frames and motion from the actual final video. Record successful and unsuccessful results, the correction attempted, and whether the next render improved.
+- Prefer small, traceable improvements rather than changing many style variables at once. Promote a lesson to the permanent guide only when it is clearly supported by an approved reference or repeated successful results.
+- Keep the style consistent across the full video: mascot, props, vehicles, buildings, environments, graphics, and effects must look as if they belong to the same animated world.
+- Do not chase novelty or make the style progressively more complex just for the sake of change. The goal is increasing fidelity, consistency, polish, and storytelling clarity while staying faithful to the approved reference.
+
+### Learning and capability boundaries
+
+This is persistent project-level learning through reference analysis, stored observations, updated guides, reusable prompts, comparisons, and quality checks. It does not retrain Claude's underlying model weights or guarantee perfect visual imitation. Claude must explicitly read and apply the saved records on later runs. If reference files are inaccessible, state that limitation and do not claim the style-learning step was completed.
