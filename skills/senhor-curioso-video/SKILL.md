@@ -472,24 +472,60 @@ Every video must look thoughtfully produced, with a balanced level of visual det
 
 For each scene, the production plan should briefly specify the main subject/action, environment, camera/framing, important graphic elements, lighting/mood, and transition. Be specific enough to guide production, without writing unnecessarily long prompts.
 
-## Official visual direction — professional Cartoon 3D, not realism
+## Official visual direction — simple, clean Cartoon 3D (approved visual reference)
 
-The user's explicit preference is a clearly stylized **Cartoon 3D** look. Do not interpret “cinematic”, “high quality”, “polished”, “detailed”, “natural”, or “professional” as a request for photorealism. The final image must read unmistakably as animated cartoon artwork, not as a photograph or live-action/VFX simulation.
+The user explicitly approved the latest generated image as the exact general visual direction for Senhor Curioso videos. Treat that image as the style target: a **simple, unmistakably cartoon 3D illustration**, with clean shapes, bold colors, soft rounded forms, and minimal visual complexity. This is not realistic 3D, not semi-photorealistic animation, and not a highly detailed cinematic render.
 
-- **Target style:** polished, high-end 3D cartoon animation with appealing stylization, expressive shapes, readable silhouettes, and a cohesive animated-film aesthetic.
-- **Not photorealistic:** avoid hyperrealism, photographic skin/material rendering, documentary-photo appearance, lifelike pores, gritty realism, and attempts to make every object indistinguishable from a real photograph.
-- **Not primitive or blocky:** do not use crude cubes, plain spheres, simple cylinders, flat rectangles, low-poly placeholders, or block/voxel/maquette styling as finished designs for important story objects. Build objects with recognizable, thoughtfully designed cartoon silhouettes and meaningful details.
-- **Organic stylization:** use rounded, flowing, appealing forms; slightly exaggerated but coherent proportions; softened edges; clear component separation; and shapes that communicate each object's identity and function. Cartoon stylization must not erase the object's recognizable structure.
-- **Characters and expressions:** use expressive cartoon faces, readable gestures, appealing poses, and fluid animation. Keep anatomy intentionally stylized and consistent rather than photorealistic.
-- **Color and materials:** use rich, harmonious, vibrant colors where appropriate; clean, attractive stylized materials; controlled highlights; soft, deliberate shadows; and polished surfaces. Materials should look designed for a cartoon world, not like raw photographic scans.
-- **Lighting and composition:** use professional animated-film lighting, depth, atmosphere, deliberate camera framing, and clear subject hierarchy. Cinematic lighting is welcome; photorealistic rendering is not.
-- **Environment:** create visually rich but uncluttered cartoon environments. Keep the level of detail balanced: neither simplistic nor overloaded.
-- **Consistency:** apply the same Cartoon 3D art direction across characters, props, environments, diagrams, and transitions. Do not mix a cartoon mascot with unrelated photorealistic objects or backgrounds unless the story explicitly requires a clearly intentional contrast.
-- **Official mascot lock:** the canonical Senhor Curioso reference remains unchanged. Preserve the exact supplied mascot design and identity; do not redesign or reinterpret him to fit a different cartoon style. Only pose, gesture, framing, and scene placement may vary, with subtle expression changes that preserve his identity.
-- **Prompt wording:** explicitly request “professional stylized Cartoon 3D animation, clearly cartoon, expressive, organic rounded forms, vibrant cohesive colors, polished animated-film finish; not photorealistic, not hyperrealistic, not blocky, not primitive geometric placeholders.” Tailor details to the scene rather than pasting style words without describing the actual subject.
-- **Quality-control gate:** before rendering and during frame-by-frame review, check both sides of the requirement: (1) does the result clearly look like polished Cartoon 3D rather than realistic photography, and (2) are important objects modeled as recognizable, organic, well-designed cartoon forms rather than crude geometric primitives? Correct either failure before approval.
+### Core appearance
 
-When there is a conflict between generic instructions about realism/natural appearance and this section, this explicit Cartoon 3D direction takes priority. “Believable” means visually coherent within a stylized cartoon world, not photorealistic.
+- **Clearly cartoon:** the first impression must be a friendly animated cartoon, like a polished 3D cartoon illustration or family-friendly animated explainer. Avoid realistic rendering cues that make the image look like a photograph, a live-action frame, or a realistic CGI scene.
+- **Simple, readable design:** use a small number of clear shapes and visual elements. Prioritize immediate readability on a phone screen. Keep the subject and the idea of each shot obvious at a glance.
+- **Rounded stylization:** use smooth, soft, rounded, slightly exaggerated cartoon forms. Keep silhouettes clean and recognizable. Avoid sharp, overly intricate, mechanically complex, or excessively realistic surface detail.
+- **Clean color treatment:** use bright, saturated, cheerful colors with clear separation between elements. Prefer simple color areas and gentle gradients over complex realistic textures. Maintain a coherent palette within each scene.
+- **Soft 3D finish:** use gentle shading, soft highlights, subtle depth, and soft shadows to make the artwork feel three-dimensional without making materials look realistic. Avoid harsh specular reflections, gritty surfaces, pores, photographic texture, and dramatic realism.
+- **Character proportions:** expressive cartoon proportions, large readable eyes, clear facial expressions, and simple readable gestures. Do not add unnecessary facial or clothing detail.
+- **Backgrounds:** keep backgrounds clean, attractive, and supportive of the story. Use a few clear visual cues rather than dense scenery. For space scenes, the approved example's deep blue starry background, simple glowing stars, soft blue cloud shapes near the lower edge, and clear uncluttered composition are a useful reference. For other topics, adapt the background to the subject while preserving the same simple cartoon language.
+- **Objects and environments:** all objects must look like designed cartoon props, not real photographed objects. Preserve their recognizable identity and essential structure, but simplify secondary details. Use rounded, clean, intentional forms rather than primitive placeholder geometry.
+- **Graphics and text:** use simple, bold, high-contrast visual explanations and short labels only when useful. Graphics should feel integrated into the cartoon world, not like complicated technical dashboards.
+- **Composition:** one main subject/action per shot whenever possible. Keep strong visual hierarchy, clear spacing, uncluttered framing, and safe margins for vertical mobile viewing.
+- **Animation:** use smooth, friendly, readable movement. Favor clear gestures, expressive poses, simple object motion, and gentle camera movement. Avoid overcomplicated effects, excessive particles, fast ornamental motion, and unnecessary cinematic spectacle.
+- **Detail level:** deliberately keep detail low-to-medium. The desired result is polished and professional because of its clarity, consistency, composition, color, and execution—not because it contains many tiny details.
+
+### Explicitly avoid
+
+- Photorealism, hyperrealism, realistic CGI, live-action/VFX appearance, realistic skin, pores, fine hair strands, photographic textures, gritty material scans, and physically realistic surface imperfections.
+- Highly detailed cinematic realism, dramatic realistic lighting, complex reflections, excessive depth-of-field blur, and elaborate environments that compete with the subject.
+- Overdesigned characters, intricate costume details, excessive micro-textures, overly complex backgrounds, clutter, and decorative effects that do not help explain the story.
+- Generic flat primitive placeholders, crude cubes, simple cylinders, blocky/voxel models, or perfect geometric shapes used as finished substitutes for recognizable objects. Simple does not mean careless or unfinished.
+- Mixing a simple cartoon character with realistic photographic objects or backgrounds. Every major visual element must belong to the same simple cartoon world.
+
+### Official mascot identity — strict reference lock
+
+The user's supplied Senhor Curioso image remains the canonical character reference and takes priority over any generated example. Preserve the exact mascot from that supplied image: rounded bald head, blue bowler hat with yellow band, large round gold glasses, large expressive eyes, brown moustache, teal/turquoise vest with yellow buttons, black sleeves/arms, and black cane with a white tip. Preserve the exact silhouette, proportions, colors, and defining facial details. Do not substitute the different mascot design that may appear in generated style examples. The approved generated image defines the **rendering style only**; the user's original image defines the **character identity**. Only pose, gesture, expression within the same design, framing, and scene placement may change.
+
+### Required prompt direction
+
+For every scene and asset prompt, describe the subject and action, then explicitly request a style equivalent to:
+
+“Simple, clean, polished Cartoon 3D illustration; unmistakably animated cartoon, rounded friendly shapes, expressive readable character design, bright saturated colors, clean color areas, soft gentle 3D shading, subtle highlights and soft shadows, minimal secondary detail, uncluttered background, clear composition, professional family-friendly cartoon explainer aesthetic. Keep everything stylized and simple; absolutely no photorealism, no hyperrealistic CGI, no photographic textures, no realistic materials, no excessive detail.”
+
+Adapt the wording to the actual scene. Do not rely on the style phrase alone: specify which details must remain simple, what the viewer should notice first, and which background elements are essential.
+
+### Visual approval gate
+
+Before accepting a generated asset, scene, or final video, check:
+
+1. Does it look immediately like a simple cartoon illustration rather than realistic CGI or a photograph?
+2. Are shapes rounded, clean, expressive, and easy to understand?
+3. Are colors bright, clear, and cohesive without realistic texture overload?
+4. Is the background simple and supportive rather than busy or cinematic-realistic?
+5. Is the amount of detail restrained and readable on a phone?
+6. Does the official mascot match the user's original reference exactly, rather than the character in a generated style sample?
+7. Are important objects recognizable and thoughtfully stylized rather than crude geometric placeholders?
+
+If any answer fails, revise the prompt, asset, lighting, materials, or composition and regenerate/re-render before approval. Do not accept a realistic result merely because it is technically detailed or visually impressive.
+
+When any generic instruction elsewhere asks for cinematic realism, realistic materials, highly detailed environments, or photorealistic objects, this approved simple Cartoon 3D direction takes priority. “Professional” means clean, consistent, expressive, polished, and visually clear—not realistic or complicated.
 
 ## Mandatory frame-by-frame visual inspection and correction
 
