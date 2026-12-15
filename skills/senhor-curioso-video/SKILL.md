@@ -180,6 +180,31 @@ Use this as the default pacing blueprint only when the selected target is approx
 - **20–30s — Strongest reveal/payoff:** Deliver the most interesting verified discovery or explanation. Make sure it fulfills the opening promise. Do not save essential context until after the reveal.
 - **30–35s — Memorable close and CTA:** End with a concise takeaway or a final thought, then include the exact required CTA: “Para mais vídeos como esse, siga o Senhor Curioso!” Fit it naturally into the target duration.
 
+### Mandatory high-retention storytelling in every video
+
+These are mandatory production requirements for **every** Senhor Curioso video, regardless of topic or duration. They are not optional creative suggestions.
+
+- **Strong opening hook:** the first seconds must immediately earn attention with a specific, compelling question, surprising fact, contradiction, consequence, or vivid situation. No greeting, slow introduction, generic channel intro, or context dump before the hook.
+- **Retention throughout:** do not treat the hook as the only retention device. Build a clear curiosity gap, deliver information in escalating beats, introduce meaningful new information or a visual development regularly, and keep the central question alive until its payoff.
+- **Frequent micro-payoffs:** give the viewer small discoveries, surprising details, contrasts, questions, or consequences along the way. Resolve any open loop before the ending. Every sentence and scene must advance the story.
+- **Satisfying payoff:** the strongest reveal or explanation must fulfill the opening promise. End with a memorable takeaway and the required CTA without delaying or hiding the answer.
+- **No dishonest retention tricks:** never use a false promise, fabricated cliffhanger, misleading hook, artificial suspense, repetition, or filler. Retention must come from a genuinely interesting and accurate story.
+- **Mandatory pre-production check:** before rendering, verify that the script has a strong first line, clear curiosity gap, progressive escalation, at least one meaningful development/payoff before the final reveal, a satisfying answer, and a natural CTA. Rewrite any weak section.
+- **Mandatory final check:** watch the complete rendered video and confirm that the opening is immediate, pacing remains purposeful, visual changes support each narrative beat, and no dead section causes avoidable loss of attention.
+
+### Character dialogue and immersive storytelling
+
+Use short character lines within the story whenever they naturally improve immersion, emotional connection, clarity, humor, tension, or retention. Do not force dialogue into a story where it would feel artificial.
+
+- Characters shown as active participants may speak brief, purposeful lines: reactions, questions, warnings, doubts, exclamations, or concise exchanges.
+- Dialogue must be original, natural Brazilian Portuguese, easy to understand on first hearing, and directly connected to the event on screen. It should add a perspective or emotional reaction rather than repeat the narrator.
+- Keep lines short and strategically placed. Do not let dialogue delay the explanation, weaken the hook, interrupt the narrative flow, or overcrowd a short video.
+- The narrator remains responsible for guiding and explaining the story. **Senhor Curioso remains the main presenter** and may interact with the scene or other characters; supporting characters do not take over the channel identity.
+- Give each speaking character a consistent, understandable role and emotional intention. Match facial expression, body language, camera framing, and on-screen action to the line.
+- Plan each spoken line in the storyboard with speaker, exact text, emotional intention, timing, and corresponding visual action. Include it in the audio timeline and subtitles.
+- If character dialogue requires additional voices, use only voices actually available and authorized in the connected ElevenLabs account. Do not invent voice IDs, silently substitute voices, or imply that a separate character voice was generated when it was not. If distinct voices are unavailable, ask before changing the established voice setup or use a clearly labeled narrator-delivered line only when that remains understandable.
+- Dialogue is a storytelling tool, not a quota: include it when it strengthens the scene; omit it when it does not.
+
 ### Scriptwriting rules that protect retention
 
 - Write the opening line first. It must create immediate interest in the actual subject, be specific, easy to understand on first hearing, and accurately represent what the video will deliver.
@@ -268,6 +293,29 @@ Language and suitability requirements:
 - Check pronunciation, accent, fluency, intelligibility, pacing, and whether the result sounds natural in Brazilian Portuguese. Do not assume that an English voice will sound natural in Portuguese merely because the API accepts the text.
 - If the Portuguese test is unnatural, heavily accented, or unclear, pause and report the result. Do not silently switch back to Fabio Brenner or choose another voice; ask the user before changing the selected voice.
 - Do not claim the voice is suitable for `pt-BR` until the generated test audio has actually been reviewed.
+
+### Emotion, tone, and performance direction — adapt to the story
+
+The narration must be performed, not read flatly. **Choose the emotional delivery for each video and vary it across the story when the events call for it.** The selected default voice identity remains unchanged unless the user authorizes a voice change; emotional direction changes the performance, not the voice identity.
+
+- Before generating audio, create a narration-direction sheet that maps each sentence or segment to its intended emotion, energy, intensity, pace, pause, emphasis, and delivery.
+- Choose tone according to the actual subject and moment. Examples include:
+  - **Animated / enthusiastic:** fun discoveries, exciting facts, energetic reveals.
+  - **Soft / gentle:** emotional, reflective, delicate, or reassuring moments.
+  - **Angry / indignant:** injustice, conflict, or a genuinely outrageous event; do not overact or manufacture anger.
+  - **Mysterious / suspenseful:** mysteries, unexplained phenomena, or a build-up to a verified reveal.
+  - **Afraid / tense:** danger or a character's fear within the story.
+  - **Surprised / amazed:** unexpected facts, reversals, and discoveries.
+  - **Serious / authoritative:** important scientific, historical, or sensitive explanations.
+  - **Whispered / intimate:** a deliberate suspense beat or confidential-feeling moment, only where intelligible.
+- Emotional delivery can change within one video. For example: begin with an intriguing, mysterious hook; become clearer and more energetic during the explanation; intensify at the reveal; then close with confident warmth.
+- Use natural Brazilian Portuguese prosody, expressive but intelligible articulation, intentional pauses, emphasis on key words, and pace variation. Do not shout, whisper, or exaggerate continuously.
+- Match emotion to meaning and factual context. Do not use comic anger, fear, or excitement in a way that trivializes serious subjects or misrepresents real events.
+- Translate the direction sheet into the controls the connected ElevenLabs model actually supports (for example, supported audio tags, text instructions, stability/style settings, or segment-level generation). Inspect current integration/model capabilities first; do not assume every model supports every tag or control.
+- If the selected model supports expressive tags or segment-level controls, use them appropriately and preserve the exact spoken words. If it does not, use supported settings or separate segment generation only when technically reliable. Never insert stage directions into the spoken text as if they were dialogue.
+- Keep the selected voice ID consistent. Do not switch voices to simulate emotions unless the user explicitly approves that change.
+- Listen to the generated audio and verify that the emotion is audible, appropriate, natural, and synchronized with the story. If the output sounds flat, exaggerated, unnatural, or unintelligible, revise supported settings and regenerate; do not mark the voice stage complete until reviewed.
+- Store the emotion map and actual ElevenLabs model/settings used in production metadata so the result can be reproduced on a resumed run.
 
 Narration direction:
 - Character: friendly, optimistic, approachable presenter with curiosity and personality.
