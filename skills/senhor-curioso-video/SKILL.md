@@ -552,6 +552,55 @@ After the first complete render, Claude must perform a dedicated visual quality-
 
 If the tools available in the execution environment cannot extract, inspect, or correct rendered frames, do not pretend this quality-control pass happened. Pause approval, state the exact limitation, and request or configure a suitable video/frame inspection workflow. A video is not production-ready merely because it rendered successfully.
 
+## Mandatory real integration tests — voice, synchronization, and rendering
+
+A successful API response, a generated script, a successful build, or a render command returning exit code 0 is not sufficient proof that the audio/video pipeline works. Claude must execute and record real end-to-end tests using the configured services and actual media files. Never mark a test as passed based only on code inspection, mock data, a dry run, a placeholder file, or an assumed result.
+
+### A. Real ElevenLabs voice-generation test
+
+Before relying on a voice configuration for a production:
+
+1. Confirm the ElevenLabs integration is actually connected and authorized in the current environment. Confirm the configured voice ID and Brazilian Portuguese settings without exposing credentials.
+2. Generate a short, representative Brazilian Portuguese test passage using the configured voice and actual ElevenLabs text-to-speech service. Use the real selected voice ID; do not silently substitute another voice.
+3. Retrieve/download the generated audio through the configured integration and verify that the file exists, is non-empty, has a supported audio format, and can be decoded by FFmpeg/FFprobe or another available media inspector.
+4. Inspect the actual audio by listening when playback is available. Check Portuguese pronunciation, intelligibility, clipping, pauses, pacing, emotional delivery, and whether the selected voice is appropriate. If playback/listening is unavailable, record that limitation and do not claim subjective audio quality was verified.
+5. Record the voice ID, model/settings exposed by the service, generation timestamp, output path, duration, file format, validation commands/results, and any quality observations. Never log API keys or sensitive tokens.
+6. If generation, retrieval, decoding, or quality validation fails, preserve diagnostic information, correct the configuration or workflow, and repeat the real test. Do not mark voice integration as validated until it passes.
+
+Do not use a paid model, buy credits, upgrade a plan, or incur a new charge without the user's separate explicit authorization. Use existing authorized access/allowance only; if insufficient, pause and report the blocker.
+
+### B. Real narration-to-scene synchronization test
+
+Use the actual generated narration file and the actual Remotion composition/timeline, not a mock duration or manually assumed timing.
+
+1. Read the narration duration and, where possible, obtain word/phrase timestamps from a real alignment process or measured audio analysis. If exact word-level alignment is unavailable, use measured phrase/segment boundaries and label the precision honestly.
+2. Build the scene timeline from the real audio duration. Ensure the first hook appears immediately, scene changes follow the spoken content, visual reveals align with the corresponding narration, and the final CTA is both visible and audible.
+3. Render a short synchronization test clip with the real narration, at least one scene transition, captions, and any required sound/music mix. Inspect and listen to the resulting clip.
+4. Check for early/late scene changes, captions that appear before/after the spoken phrase, truncated words, silent gaps, overlapping speech, abrupt audio cuts, incorrect speed changes, and CTA timing errors.
+5. Compare key audio events/phrase boundaries with frame timestamps. Record the measured offset or tolerance used. If alignment is estimated rather than measured, explicitly label it as estimated.
+6. Correct the timeline or caption timing and rerun the test until no material synchronization defect remains.
+
+### C. Real Remotion + FFmpeg rendering test
+
+Run an actual render using the configured Remotion project and actual assets, then finalize/mux with FFmpeg where required.
+
+1. Confirm the real project entry point, composition ID, dependencies, assets, and required environment variables are available. Do not assume a command or path exists; inspect the project configuration first.
+2. Render a representative short test composition before a full production render when practical. The test must include the mascot or a real project asset, motion, a scene transition, captions/graphics, and narration.
+3. Execute the real Remotion render command and capture its exit status, logs, elapsed time, and output path. Then run the actual FFmpeg finalization/mux command if the workflow requires it.
+4. Validate the final output with FFprobe or equivalent: file exists and is non-empty; video and audio streams are present; container/codec are supported; dimensions are 1080x1920; aspect ratio is 9:16; frame rate is 30 FPS; duration is within the selected story target; audio is decodable and not unintentionally silent.
+5. Play back the final muxed file from beginning to end when playback is available. Verify the actual rendered picture and sound together, including opening hook, transitions, captions, narration, audio mix, and final CTA. Do not validate only a silent intermediate render.
+6. Inspect representative frames and run the mandatory frame-by-frame visual quality-control process. If any critical or major issue is found, fix it and rerender/reinspect.
+7. Preserve render logs, FFprobe output, test media, final media, and a validation report. Record exact commands and tool versions where available.
+
+### D. Repeatability and regression checks
+
+- Run the real voice, synchronization, and render tests when first configuring the pipeline, after material changes to voice settings, timeline logic, Remotion composition, FFmpeg commands, dependencies, or media-processing code, and whenever a previous run fails.
+- Maintain automated tests for deterministic logic (for example duration calculations, scene-boundary calculations, caption timing, file validation, and output metadata) where practical. These unit/integration tests supplement—but never replace—the real media-generation and playback tests.
+- Keep a small, reproducible test fixture and expected validation criteria. Do not commit generated audio/video containing private data or secrets.
+- Record pass/fail status, date, environment, tool versions, test artifact paths, measured results, failure details, and corrective actions in learning/production-lessons.md or a dedicated tests/test-report.md. Preserve historical results rather than overwriting them.
+- A test passes only when the real operation completed and its output was inspected against the criteria. If a capability is unavailable (for example, no audio playback, no connected ElevenLabs account, or no working render environment), mark it BLOCKED or NOT VERIFIED, state why, and identify the next required action. Never convert a blocked or unrun test into a pass.
+- Do not claim that the whole pipeline is production-ready until voice generation, synchronization, final muxed playback, and render validation have each passed in the current configured environment.
+
 ## Continuous learning from every success and failure
 
 Claude must improve the Senhor Curioso production workflow using evidence from every completed video, every frame-inspection pass, every correction, and every available performance review. Treat each production as a learning cycle, not an isolated task.
