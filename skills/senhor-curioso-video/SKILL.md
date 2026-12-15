@@ -690,6 +690,46 @@ A production is complete only when:
 
 If any criterion fails, keep the production open and resume from the relevant stage.
 
+## Post-production social description and posting-time recommendation
+
+After the video has been fully created, rendered, and technically/visually validated, Claude must also prepare the publication copy and recommend suitable posting times. This is a required deliverable for every completed video, even when automatic publishing is disabled.
+
+### Attention-grabbing video description
+
+- Write a compelling, platform-appropriate description in natural Brazilian Portuguese for the actual finished video.
+- Start with a strong curiosity hook or attention-grabbing question that makes viewers want to watch, without revealing the entire payoff immediately.
+- Create interest using the real subject and strongest verified point from the video. The description must accurately represent the content; never use misleading clickbait, exaggerated claims, fabricated facts, or promises the video does not fulfill.
+- Keep the copy concise, easy to read on a phone, and appropriate for TikTok, Instagram Reels, and YouTube Shorts. Adapt the wording to each platform when useful rather than assuming one caption performs identically everywhere.
+- Include a natural call to action encouraging comments or discussion when relevant, and include the required channel CTA: “Para mais vídeos como esse, siga o Senhor Curioso!”
+- Add a small, relevant set of hashtags only when they genuinely describe the topic and audience. Avoid generic hashtag stuffing, unrelated trending tags, or claims that hashtags guarantee reach.
+- If the platform supports separate title and description fields, prepare them separately. For YouTube Shorts, provide a concise searchable title as well as the description.
+- Save the final copy in the production folder (for example, `output/YYYY-MM-DD/description.md`) and include the platform-specific variants where prepared.
+- Before delivery, proofread spelling, punctuation, clarity, factual accuracy, hook strength, and CTA. Ensure the copy matches the final edited video, not an earlier script version.
+
+### Recommended posting times
+
+Provide a practical recommendation for when to publish the finished video, using the audience's local time zone. The default target audience is Brazil; use `America/Sao_Paulo` unless the user or connected account specifies another audience/time zone.
+
+1. **Use first-party account analytics when available and authorized.** Check the platform's audience activity/“most active times” data, historical performance by day and hour, and comparable videos from the channel. Prefer the user's own account data over generic internet advice.
+2. Compare posting windows using comparable videos and relevant outcomes when available (for example, reach, views, watch time, retention, shares, saves, and follows). Record the sample size and date range. Do not infer a reliable best time from one post or a very small sample.
+3. If first-party analytics are unavailable, research recent, reputable platform-specific guidance or credible Brazil-focused studies/benchmarks. Clearly label these as general estimates, not personalized findings. State the source and publication/update date where possible.
+4. Do not invent audience activity charts, analytics, performance patterns, or a “best time” unsupported by evidence. If evidence is insufficient, say so and give a cautious test window rather than presenting a precise hour as proven.
+5. Recommend one primary day/time window and one alternative window for each platform the user intends to use. Include the time zone (e.g. Brasília time, UTC−3) and a brief explanation of the evidence behind the recommendation.
+6. Treat timing as a testable hypothesis, not a guarantee of views or virality. Where practical, suggest testing comparable posting windows across several posts and reviewing results after enough data has accumulated. Do not change the user's schedule or publish automatically unless separately authorized.
+
+### Required post-production handoff
+
+For every completed video, include:
+- Final video file path and validation status.
+- Ready-to-copy description/caption, with platform variants when useful.
+- A concise title for YouTube Shorts when applicable.
+- Relevant hashtags, if justified.
+- Recommended primary and alternative posting windows, by platform, with time zone.
+- The source of the timing recommendation: account analytics, external research, or a clearly labeled test hypothesis.
+- Any important limitation, such as unavailable account analytics or insufficient sample size.
+
+Save the description and posting-time rationale alongside the video artifacts. Do not mark the post-production handoff complete until both the description and timing recommendation have been prepared and checked.
+
 ## End-of-run report
 
 At the end of every run, report:
