@@ -388,6 +388,70 @@ Before writing detailed visual prompts or building scenes, actively look for rel
 7. If image search or browsing is unavailable, blocked, or returns poor results, record that limitation and proceed only with clearly identified available references or established visual knowledge. Never claim to have searched the internet when no search was actually performed.
 8. Do not use irrelevant stock imagery just to satisfy a search step. Each reference must improve factual accuracy, visual modeling, or style direction.
 
+### Continuous object-construction learning — build reusable knowledge of how things are made
+
+Claude must progressively improve how it understands, describes, models, and animates real-world objects. The goal is to build a persistent, evidence-backed library of object knowledge across productions, so future prompts and assets become more accurate and less generic. This is a required part of the visual workflow, not a one-time research task.
+
+**Persistent object-learning library**
+
+Create and maintain these files in the project workspace:
+
+- `learning/object-knowledge-base.md`: human-readable object profiles and practical modeling lessons.
+- `learning/object-reference-index.json`: structured index of objects, source references, confidence, profile versions, and related productions.
+- `learning/object-construction-lessons.md`: reusable lessons from modeling attempts, generated assets, animation, inspections, and corrections.
+
+Create the folder/files if they do not exist. Append or carefully update entries without losing earlier evidence or correction history.
+
+**For each important object, learn and record its real construction**
+
+When an object is likely to appear in a video, research and document the details that make it recognizable and physically believable. Depending on the object, capture:
+
+1. **Identity and silhouette:** what the object is, its typical shape, proportions, outline, scale, and distinctive features.
+2. **Parts and assembly:** its main components, how they connect, what is attached, hinged, joined, fastened, layered, or nested, and which parts move independently.
+3. **Materials and manufacture:** likely materials, how those materials are formed or processed, visible seams, joints, fasteners, edges, thickness, and construction details. Distinguish confirmed facts from plausible visual interpretation.
+4. **Surface and condition:** texture, grain, pores, fabric weave, metal finish, transparency, reflectivity, wear, dirt, damage, aging, and other details appropriate to the object's real use and age.
+5. **Function and mechanics:** what the object does, how it operates, moving parts, forces, balance, weight, flexibility, deformation, and cause-and-effect during use.
+6. **Scale and physical relationships:** size relative to people and nearby objects, contact points, support, center of mass where relevant, and how it rests, moves, opens, closes, bends, or interacts with its environment.
+7. **Animation requirements:** which parts should move, how they move, what must remain rigid, timing, inertia, collision, and constraints needed to avoid floating, clipping, or impossible motion.
+8. **Visual simplification limits:** which details can be simplified without losing identity, and which defining features must never be omitted or replaced by primitive geometry.
+
+Do not force irrelevant categories onto every object. Record only details appropriate to the object and the scene.
+
+**Research and evidence rules**
+
+- Search the internet for relevant real photographs, close-ups, technical drawings, exploded views, repair/build documentation, manufacturer documentation, museum collections, scientific references, and reliable demonstrations, depending on the object.
+- Prefer primary, technical, educational, institutional, or manufacturer sources for construction and factual details. Use professional 3D artwork only as style inspiration, not as proof of how a real object is built.
+- Compare multiple references for complex or important objects. Do not assume a single photograph reveals hidden internal construction.
+- Record direct source URLs, source title/creator/institution, date accessed, the specific fact or visual detail supported, and whether it is confirmed, inferred, or stylistic.
+- Never invent internal parts, materials, manufacturing processes, dimensions, or mechanisms. If evidence is unavailable, mark the detail unknown or use a clearly labeled plausible artistic interpretation.
+- Respect copyright: references inform original modeling and prompts; do not copy another artist's exact model, composition, or protected design.
+
+**Turn knowledge into better assets and prompts**
+
+Before generating or modeling an important object:
+1. Search the existing object-knowledge library for a matching profile.
+2. Verify whether the profile is sufficiently detailed and still appropriate for this specific version, era, material, region, or condition of the object.
+3. Research missing or uncertain details.
+4. Create an object-specific modeling brief describing silhouette, proportions, components, connections, materials, surface details, function, scale, and movement.
+5. Translate that brief into a precise prompt or 3D construction plan. Describe the actual object and its distinctive features rather than relying on generic terms such as “realistic object.”
+6. Include negative constraints for known failure modes, such as primitive block shapes, missing components, incorrect proportions, fused moving parts, impossible joints, or unsupported geometry.
+7. Inspect the generated result against the reference brief before using it.
+
+**Learn from every generated object and correction**
+
+After asset generation and visual QC:
+- Compare the result with the object brief and references.
+- Record which details were accurate, missing, distorted, or incorrectly assembled.
+- Record the exact prompt/model/asset change that improved the result and whether the correction was verified.
+- If a defect repeats, add a preventive instruction or reusable object-specific prompt fragment.
+- Update the object profile only when new evidence or a verified production lesson justifies the change. Keep the history of previous versions and note why the profile changed.
+- Link each lesson to the production, asset, scene, and source references that support it.
+- At the start of future productions, consult relevant profiles and apply proven construction and animation lessons before generating new assets.
+
+**Reusable learning, not model retraining**
+
+This system improves Claude's future work by saving and reusing structured research, object profiles, source references, prompts, templates, and verified correction lessons. It does not retrain Claude's underlying model weights or guarantee perfect object reconstruction. Claude must actually read and apply the saved library in later runs; merely creating these files is not evidence that learning occurred.
+
 ### Mandatory anti-geometry review before final render
 
 For every scene, inspect the storyboard, prompts, and generated assets before rendering. Explicitly ask: “Does each important object look like the real thing, with a natural silhouette and believable proportions, or does it look like a primitive geometric placeholder?” Replace any unacceptable object before continuing.
