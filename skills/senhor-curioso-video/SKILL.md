@@ -892,3 +892,35 @@ For each newly analyzed reference, add useful observations to the records and up
 ### Learning and capability boundaries
 
 This is persistent project-level learning through reference analysis, stored observations, updated guides, reusable prompts, comparisons, and quality checks. It does not retrain Claude's underlying model weights or guarantee perfect visual imitation. Claude must explicitly read and apply the saved records on later runs. If reference files are inaccessible, state that limitation and do not claim the style-learning step was completed.
+
+## Mandatory user approval gate — lock the visual reference standard after each video
+
+After each complete video has been rendered and passed the technical and visual quality checks, Claude must show the finished video (or a playable preview/link if the environment cannot embed it) to the user and explicitly ask:
+
+**“O vídeo ficou fiel ao estilo das referências que você enviou? Posso usar este resultado como padrão visual para os próximos vídeos?”**
+
+This approval gate is required before treating the newly produced result as an approved style example.
+
+### If the user answers YES
+
+- Record the user's approval, date, video path, and the reference images/videos used in `learning/visual-reference-library.md` and `learning/visual-experiments-log.md`.
+- Mark the finished video as an **approved visual-standard example** in `learning/visual-style-observations.json`.
+- Extract the reusable visual rules demonstrated by the approved result (character acting, object modeling, materials, lighting, colors, camera, composition, animation, transitions, and scene continuity) and update `learning/visual-style-guide.md` when supported by evidence.
+- Use this approved result together with the original reference images/videos as the visual target for future productions. Apply the same standard consistently to subsequent videos; do not restart style exploration or drift away from it without a reason.
+- Preserve the mascot's canonical identity and all other explicit locked requirements. Approval of a video's visual style does not authorize redesigning the mascot.
+- Keep the original references and the approved result; do not overwrite or discard them.
+
+### If the user answers NO
+
+- Do not mark the result as approved and do not adopt it as the standard for future videos.
+- Ask what looks different or incorrect, using the comparison findings to offer concrete points (for example: character proportions/identity, object design, colors, gloss/materials, lighting, camera angle, scene composition, movement, pacing, or transitions).
+- Record the feedback as a rejected or needs-correction example, clearly separating the user's stated feedback from Claude's own observations.
+- Correct the relevant assets/scenes and render a revised version when feasible. Show the revised result and ask for approval again.
+- Do not silently treat silence, lack of response, or an ambiguous answer as approval.
+
+### Continuing standard
+
+- Once approved, the latest explicitly approved result becomes the working visual standard for future videos, alongside the source references and existing non-conflicting approved rules.
+- Ask for approval again after each newly completed video as requested, so the user can confirm that the standard is still being followed. A YES confirms the result and reinforces the current standard; it does not automatically authorize unrelated changes.
+- If the user supplies a new reference or requests a deliberate style change, analyze it and ask whether it should replace or supplement the current standard when that choice is not clear.
+- Never claim the user approved a result unless they explicitly answered yes.
