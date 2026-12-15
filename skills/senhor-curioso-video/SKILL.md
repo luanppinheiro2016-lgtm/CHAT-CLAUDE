@@ -80,6 +80,25 @@ Antes de criar qualquer vídeo, faça uma pesquisa ampla para descobrir quais v�
 7. Crie um roteiro original. Use vídeos encontrados apenas como referência para entender tendências e padrões; não copie falas, roteiros, identidade visual ou material protegido.
 8. Registre a decisão e explique por que o tema escolhido supera as alternativas pesquisadas.
 
+### Análise comparativa dos vídeos encontrados — escolher o sinal mais promissor
+
+Depois de concluir a pesquisa no vidIQ (e nas demais fontes de vídeo que estiverem realmente disponíveis), **não escolha automaticamente o vídeo mais visto nem passe direto para a produção**. Primeiro, compare os candidatos entre si e produza uma síntese do que está em alta.
+
+1. Monte uma tabela interna dos vídeos candidatos, mantendo para cada um: plataforma, título/tema, link, criador/canal, data e hora de publicação quando disponíveis, idade do vídeo no momento da coleta, visualizações, curtidas, comentários, compartilhamentos e salvamentos. Registre também quais métricas não são fornecidas pela fonte.
+2. Considere obrigatoriamente:
+   - **Tempo desde a publicação:** compare vídeos com idades semelhantes sempre que possível. Calcule visualizações por hora/dia somente quando a data/hora e a contagem permitirem um cálculo confiável; identifique o resultado como ritmo aproximado, não como crescimento comprovado.
+   - **Visualizações:** observe o volume e, principalmente, se o vídeo alcançou esse volume em pouco tempo e se está acima do padrão do próprio criador/canal, quando houver dados suficientes.
+   - **Curtidas e comentários:** use como sinais complementares de reação e conversa. Calcule taxas apenas com denominadores disponíveis e identifique claramente a fórmula.
+   - **Compartilhamentos e salvamentos:** dê atenção especial a esses sinais, pois podem indicar que o conteúdo é útil, surpreendente ou digno de ser repassado. Só use números efetivamente fornecidos por analytics ou pela fonte consultada. Se o vidIQ ou a plataforma não expuser esses dados, marque como “não disponível”; nunca estime, deduza ou invente.
+   - **Contexto e adequação:** avalie se o assunto combina com o Senhor Curioso, se permite um gancho forte, explicação curta, apuração factual e abordagem original.
+3. Faça a comparação preferencialmente entre vídeos da mesma plataforma, janela temporal, formato e duração aproximada. Não compare números brutos de plataformas diferentes como se fossem equivalentes. Quando possível, compare cada vídeo com o desempenho habitual do respectivo canal/criador; se essa referência não existir, declare a limitação.
+4. Classifique cada candidato como **forte sinal**, **sinal intermediário**, **sinal fraco** ou **dados insuficientes**. A classificação deve refletir o conjunto das evidências, não uma pontuação inventada. Se criar uma pontuação auxiliar, mostre os critérios, pesos e dados ausentes; não permita que a pontuação esconda falta de métricas.
+5. Escolha o tema mais promissor para o Senhor Curioso e explique por que ele supera os demais: velocidade/idade de publicação, alcance, reação do público, compartilhamentos/salvamentos quando disponíveis, desempenho relativo, recorrência do assunto e adequação editorial. Indique também os riscos, as incertezas e o que não foi possível medir.
+6. Entregue uma síntese objetiva de **“o que está em alta”**: temas recorrentes entre os melhores candidatos, formatos/ganchos que se repetem, sinais de interesse do público e oportunidades de abordagem original. Diferencie tendência observada de hipótese. Um único vídeo com muitas views não basta para afirmar que um assunto está em alta; procure recorrência ou evidência adicional.
+7. Antes do roteiro, registre a comparação completa, os candidatos descartados, o vencedor e a justificativa em `learning/trend-research-log.json` (ou equivalente persistente). Inclua data da coleta, região, período, fontes/ferramentas realmente consultadas, métricas disponíveis/ausentes, método de comparação e nível de confiança.
+
+**Regra de decisão:** priorize evidência de desempenho recente e relativo, com atenção a compartilhamentos e salvamentos quando realmente disponíveis. Não trate curtidas ou visualizações isoladas como prova de potencial viral. Se os dados forem incompletos, escolha com cautela e diga explicitamente que a conclusão é provisória. O objetivo é selecionar o melhor candidato com as evidências existentes, não prometer viralização.
+
 ### Regras de confiabilidade e disponibilidade
 
 - Use todos os conectores/plugins relevantes que estiverem conectados e autorizados; a lista de ferramentas pode mudar entre execuções. Descubra as ferramentas disponíveis no ambiente antes de concluir que uma fonte não existe.
