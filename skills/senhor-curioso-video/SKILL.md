@@ -472,6 +472,25 @@ Every video must look thoughtfully produced, with a balanced level of visual det
 
 For each scene, the production plan should briefly specify the main subject/action, environment, camera/framing, important graphic elements, lighting/mood, and transition. Be specific enough to guide production, without writing unnecessarily long prompts.
 
+## Official visual direction — professional Cartoon 3D, not realism
+
+The user's explicit preference is a clearly stylized **Cartoon 3D** look. Do not interpret “cinematic”, “high quality”, “polished”, “detailed”, “natural”, or “professional” as a request for photorealism. The final image must read unmistakably as animated cartoon artwork, not as a photograph or live-action/VFX simulation.
+
+- **Target style:** polished, high-end 3D cartoon animation with appealing stylization, expressive shapes, readable silhouettes, and a cohesive animated-film aesthetic.
+- **Not photorealistic:** avoid hyperrealism, photographic skin/material rendering, documentary-photo appearance, lifelike pores, gritty realism, and attempts to make every object indistinguishable from a real photograph.
+- **Not primitive or blocky:** do not use crude cubes, plain spheres, simple cylinders, flat rectangles, low-poly placeholders, or block/voxel/maquette styling as finished designs for important story objects. Build objects with recognizable, thoughtfully designed cartoon silhouettes and meaningful details.
+- **Organic stylization:** use rounded, flowing, appealing forms; slightly exaggerated but coherent proportions; softened edges; clear component separation; and shapes that communicate each object's identity and function. Cartoon stylization must not erase the object's recognizable structure.
+- **Characters and expressions:** use expressive cartoon faces, readable gestures, appealing poses, and fluid animation. Keep anatomy intentionally stylized and consistent rather than photorealistic.
+- **Color and materials:** use rich, harmonious, vibrant colors where appropriate; clean, attractive stylized materials; controlled highlights; soft, deliberate shadows; and polished surfaces. Materials should look designed for a cartoon world, not like raw photographic scans.
+- **Lighting and composition:** use professional animated-film lighting, depth, atmosphere, deliberate camera framing, and clear subject hierarchy. Cinematic lighting is welcome; photorealistic rendering is not.
+- **Environment:** create visually rich but uncluttered cartoon environments. Keep the level of detail balanced: neither simplistic nor overloaded.
+- **Consistency:** apply the same Cartoon 3D art direction across characters, props, environments, diagrams, and transitions. Do not mix a cartoon mascot with unrelated photorealistic objects or backgrounds unless the story explicitly requires a clearly intentional contrast.
+- **Official mascot lock:** the canonical Senhor Curioso reference remains unchanged. Preserve the exact supplied mascot design and identity; do not redesign or reinterpret him to fit a different cartoon style. Only pose, gesture, framing, and scene placement may vary, with subtle expression changes that preserve his identity.
+- **Prompt wording:** explicitly request “professional stylized Cartoon 3D animation, clearly cartoon, expressive, organic rounded forms, vibrant cohesive colors, polished animated-film finish; not photorealistic, not hyperrealistic, not blocky, not primitive geometric placeholders.” Tailor details to the scene rather than pasting style words without describing the actual subject.
+- **Quality-control gate:** before rendering and during frame-by-frame review, check both sides of the requirement: (1) does the result clearly look like polished Cartoon 3D rather than realistic photography, and (2) are important objects modeled as recognizable, organic, well-designed cartoon forms rather than crude geometric primitives? Correct either failure before approval.
+
+When there is a conflict between generic instructions about realism/natural appearance and this section, this explicit Cartoon 3D direction takes priority. “Believable” means visually coherent within a stylized cartoon world, not photorealistic.
+
 ## Mandatory frame-by-frame visual inspection and correction
 
 After the first complete render, Claude must perform a dedicated visual quality-control pass on the actual rendered video before it can be approved or published. Do not rely only on the script, prompts, source composition, or a successful render command.
