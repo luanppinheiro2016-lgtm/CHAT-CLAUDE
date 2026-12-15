@@ -789,3 +789,66 @@ At the end of every run, report:
 - Checkpoint file location.
 - Any blocker or credential/runtime dependency.
 - Final video path only if the file was actually created and validated.
+
+
+## Visual reference lock — approved Senhor Curioso 3D preview (15/12/2026)
+
+The user explicitly approved the generated preview on 15 December 2026 as the exact target look for the channel. Treat this approval as a locked art-direction decision. Do not reinterpret, simplify, modernize, or drift away from it.
+
+### Target visual identity
+
+**Glossy, vibrant, polished stylized 3D cartoon animation** matching the approved preview:
+- Fully three-dimensional characters, props, environments, lighting, shadows, reflections, and camera staging.
+- Rounded, soft, substantial forms with smooth, polished surfaces and controlled glossy highlights.
+- Bright saturated colors, especially deep vivid blues, warm yellows, vivid greens, and clean contrasting accents.
+- Soft but clear studio/cinematic lighting, gentle ambient fill, readable highlights, soft contact shadows, and convincing depth.
+- Expressive, appealing cartoon character proportions; large readable eyes and friendly facial expressions.
+- Rich but organized educational environments, with layered foreground, middle ground, and background.
+- Objects must look like finished, recognizable 3D models, not primitive placeholders.
+- The result must look like a frame from a professionally rendered 3D animated educational video—not a flat illustration, 2D drawing, slideshow, photo montage, or static image with camera zoom.
+
+### Composition and scene language
+
+Use the approved preview's visual grammar: presenter prominently staged in the foreground, actively presenting or interacting with a clear subject; the educational subject (for example, a globe or scientific object) has its own readable space; background props support the topic without clutter; strong color separation and depth keep the scene legible on a phone screen.
+
+Build scenes as real 3D animation shots. Characters should have rigged, articulated bodies and facial controls where the chosen pipeline supports them. Animate meaningful body actions, head and eye direction, facial expressions, hand gestures, and interactions with objects. Objects should move according to their physical role. Use actual 3D camera movement and parallax arising from a 3D scene, not merely a zoom applied to a still image.
+
+### Mascot identity — two references, two separate purposes
+
+1. **Original user-supplied Senhor Curioso image** remains the authoritative identity reference. Preserve the mascot's recognizable design and all defining features; do not invent a replacement or silently change his identity.
+2. **The user-approved generated preview from 15/12/2026** is the authoritative *style, rendering, lighting, color, composition, environment, and 3D animation-quality* reference.
+
+Do not confuse these roles. The approved preview demonstrates the desired rendering style and scene quality; it does not authorize changing the mascot's original identity. If a generated result changes the mascot, correct it using the original identity reference while retaining the approved preview's exact visual style.
+
+### Required visual prompt block
+
+Include this direction in every image, asset, scene, and video-generation brief (adapt only the subject-specific content; do not weaken the style):
+
+"Match the user's approved Senhor Curioso visual reference exactly in art direction: glossy vibrant polished stylized 3D cartoon animation; fully dimensional rounded characters and props; smooth refined surfaces with controlled glossy highlights; vivid saturated colors; deep rich blue environments with bright yellow, green, and contrasting accents where appropriate; soft cinematic/studio lighting, gentle fill, clear highlights, soft contact shadows, rich depth, and professional educational-animation composition. Stage the presenter prominently and let him actively interact with the subject. Every visible element must belong to the same coherent 3D animated world. This must look like a professionally rendered frame from a real 3D animated video, never like 2D artwork, a flat illustration, photorealism, a slideshow, or a still image with artificial zoom."
+
+### Negative constraints
+
+Never drift toward:
+- flat 2D illustration, vector art, hand-drawn cartoon, or paper-cutout visuals;
+- photorealism, hyperrealistic CGI, or live-action textures;
+- low-poly, voxel, blocky, primitive, unfinished, or placeholder geometry;
+- overly matte, dull, washed-out, desaturated, muddy, or dark visual treatment;
+- generic toy-like redesigns that alter the mascot;
+- unrelated art styles mixed between shots;
+- static-image sequences falsely described as real 3D animation.
+
+### Animation proof and quality gate
+
+A still preview can validate the look, but cannot prove that a video is animated. For every production, verify that the final video contains genuine temporal motion: character/body/face movement, object movement, environmental animation where relevant, and/or actual 3D camera movement in a coherent 3D scene. Do not claim real 3D animation if the pipeline only pans, zooms, or transitions between still images.
+
+Before approving any scene or final video, compare it against both references:
+- identity match against the original mascot reference;
+- style/render match against the user-approved 15/12/2026 preview;
+- 3D depth, model quality, lighting, color, and composition;
+- visible, meaningful motion in the rendered video.
+
+If either reference asset is unavailable to the generation/rendering environment, stop and report the missing asset. Do not pretend a textual description is an equivalent substitute.
+
+### Reference asset handling
+
+The approved preview generated on 15/12/2026 is available in the originating ChatGPT conversation as `bright_colorful_3d_cartoon_cgi_scene_in_a_kid_fri.png` (1672 × 941). It must be copied into the project repository as `skills/senhor-curioso-video/assets/approved-visual-reference.png` and attached/passed to visual-generation tools as a reference image. The original user-supplied mascot image must also be stored separately as the identity reference. Do not overwrite either reference. If the approved preview has not yet been copied into the repository/runtime, mark the reference-asset setup as BLOCKED rather than claiming it is installed.
