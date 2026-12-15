@@ -354,6 +354,46 @@ Failure handling:
 - The ElevenLabs audio file must remain available as a production asset for resuming or re-rendering; do not regenerate it unnecessarily if it is valid and already approved.
 
 ## Visual quality standard — polished, detailed, never overly simplistic
+### Mandatory visual direction — no simplistic geometric objects
+
+This is a mandatory visual constraint for every scene, asset, animation, and generated video. Do not represent story objects or environments as crude primitive shapes or simplistic geometric stand-ins.
+
+**Prohibited as the finished visual style:**
+- Cubes, plain blocks, perfect spheres, simple cylinders, or other primitive forms used as the final appearance of meaningful story objects.
+- Rectangles, triangles, or circles used as literal props, furniture, buildings, vehicles, people, animals, body parts, landscapes, or other real-world objects.
+- Characters or important scene elements assembled from obvious primitive shapes.
+- Block-built environments, toy-like maquettes, crude low-poly placeholder scenes, or compositions that look like a pile of geometric blocks.
+- Placeholder geometry left in the final render when a natural, recognizable model is required.
+
+**Required visual style:**
+- Use recognizable 3D objects with organic, natural, irregular silhouettes and believable real-world proportions.
+- Model anatomy, faces, animals, plants, terrain, architecture, vehicles, tools, and other objects according to their actual defining characteristics.
+- Prioritize refined 3D modeling, considered surface detail, convincing textures, sophisticated materials, cinematic lighting, natural shadows, depth of field, and fluid, physically believable animation.
+- Aim for professional cinematic-cartoon 3D quality: visually rich and polished, balancing stylization with believable form. Do not mistake this for a requirement to make every scene photorealistic.
+- Keep environments detailed enough to establish place, scale, and atmosphere, but avoid clutter and decorative elements that do not support the story.
+- Use primitive geometry only as hidden construction scaffolding, a technically necessary base mesh, or an intentional abstract graphic when the concept itself is geometric. It must not remain as a crude substitute for a recognizable object in the final image.
+
+**Main rule:** every meaningful object should look like the real object it represents, not like a basic geometric shape standing in for it. If a generated asset looks blocky, generic, primitive, or like a placeholder, revise the prompt, model, or asset before using it.
+
+### Internet visual-reference research — required before scene design
+
+Before writing detailed visual prompts or building scenes, actively look for relevant visual references on the internet when browsing/search tools are available.
+
+1. Search for reference images, photographs, diagrams, museum/archive images, scientific illustrations, real environments, object close-ups, and professional 3D examples relevant to the selected topic and its key scenes.
+2. Prefer authoritative or primary sources for factual subjects (for example, scientific institutions, museums, universities, government agencies, archives, and reputable educational sources). Use professional visual portfolios or production references for style and material inspiration where appropriate.
+3. Inspect the references for accurate shape, anatomy, proportions, surface details, materials, environment, lighting, and physical behavior. Use these observations to improve the scene plan and prompts.
+4. Keep a reference log with the source title, direct URL, creator/institution when available, what visual detail it supports, and whether it is a factual reference or a style reference.
+5. Use references as guidance, not as assets to copy. Do not reproduce another creator's exact composition, character design, artwork, animation, or protected visual identity. Create original scenes consistent with the Senhor Curioso style and the official mascot lock.
+6. When possible, gather more than one reference for important subjects so a single unusual or inaccurate image does not determine the design. Cross-check factual details across credible sources.
+7. If image search or browsing is unavailable, blocked, or returns poor results, record that limitation and proceed only with clearly identified available references or established visual knowledge. Never claim to have searched the internet when no search was actually performed.
+8. Do not use irrelevant stock imagery just to satisfy a search step. Each reference must improve factual accuracy, visual modeling, or style direction.
+
+### Mandatory anti-geometry review before final render
+
+For every scene, inspect the storyboard, prompts, and generated assets before rendering. Explicitly ask: “Does each important object look like the real thing, with a natural silhouette and believable proportions, or does it look like a primitive geometric placeholder?” Replace any unacceptable object before continuing.
+
+During final frame-by-frame quality control, flag and correct primitive-looking objects, blocky models, artificial maquette-like environments, crude anatomy, and missing natural surface detail. The prohibition does not apply to intentional diagrams or abstract graphics whose purpose is to explain geometry; keep those visually distinct from realistic story props and environments.
+
 
 Every video must look thoughtfully produced, with a balanced level of visual detail: clearly above a basic/slideshow result, but not overloaded with unnecessary complexity. Aim for a cohesive, polished 3D explainer style.
 
