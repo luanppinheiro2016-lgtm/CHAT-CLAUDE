@@ -43,6 +43,19 @@ The intended daily production start is 00:01 in the America/Sao_Paulo time zone.
 
 A scheduler or external orchestrator must trigger the production run. This Skill does not run continuously, wake itself up, or create scheduled executions merely by containing this instruction. The scheduler must use the correct time zone and must invoke an execution environment that has access to the project files and required credentials.
 
+## Referências visuais enviadas pelo usuário — entrada obrigatória em cada vídeo
+
+No início de cada nova produção, solicite/aguarde que o usuário envie as imagens de referência visual que deseja usar naquele vídeo. Não comece a criação visual final antes de receber essas referências, salvo se o usuário dispensar explicitamente essa etapa.
+
+- Trate as imagens enviadas naquela produção como a referência visual prioritária para estilo de animação, modelagem, materiais, paleta, iluminação, sombras, composição, enquadramento, cenários, ritmo visual e linguagem de câmera.
+- Analise as imagens uma vez e produza um brief visual curto e acionável. Extraia regras reutilizáveis sem copiar personagens, marcas, cenas ou elementos protegidos que não pertençam ao usuário.
+- Siga o padrão das referências de forma consistente em todas as cenas: não misture cartoon 3D com fotografia/hiper-realismo, não use visual low-poly, formas primitivas ou objetos geométricos simplificados como resultado final.
+- As referências de estilo não substituem a imagem canônica do mascote. Preserve a identidade oficial do Senhor Curioso conforme a seção de continuidade do personagem.
+- Se o usuário enviar referências diferentes em uma nova produção, use as novas imagens para orientar o estilo daquele vídeo, mantendo o mascote oficial intacto. Não presuma que imagens anexadas em conversas anteriores estejam acessíveis; se não estiverem disponíveis no contexto ou workspace atual, peça que sejam reenviadas.
+- Não faça pesquisas extensas na internet para substituir as imagens que o usuário prometeu enviar. Só procure referências externas adicionais quando o usuário pedir ou quando uma lacuna técnica específica impedir a produção; explique brevemente por que são necessárias.
+- Antes de renderizar, compare storyboard, assets e cenas com o brief visual. Corrija desvios antes de finalizar.
+- Ao final, peça a aprovação visual obrigatória já definida nesta Skill. Só incorpore o resultado como novo padrão aprovado depois de uma confirmação explícita do usuário.
+
 ## Official character continuity — exact reference lock
 
 The user's supplied image is the single canonical design for Senhor Curioso. Reproduce that character identically in every video. This is a strict visual identity requirement, not a loose inspiration.
@@ -57,61 +70,37 @@ The user's supplied image is the single canonical design for Senhor Curioso. Rep
 - Ensure the reference image is stored in the project assets and available to the generation workflow. If it is not present in the workspace, request that it be added; do not pretend a text description is an equivalent reference.
 
 
-## Pesquisa de tendências — usar todos os conectores e plugins relevantes disponíveis
+## Pesquisa de tendências — vidIQ exclusivamente para descoberta
 
-Antes de criar qualquer vídeo, faça uma pesquisa ampla para descobrir quais vídeos, assuntos e formatos estão bombando. **Use todos os conectores, plugins, MCPs, skills e ferramentas de pesquisa que estejam conectados, autorizados, acessíveis e sejam relevantes para descoberta, busca ou análise de vídeos e tendências.** Não se limite a uma ferramenta específica nem ignore uma fonte relevante que já esteja conectada.
+O vidIQ é uma ferramenta de pesquisa, não uma ferramenta de produção. Use-o exclusivamente para descobrir tendências, temas, vídeos de referência e métricas públicas do YouTube/Shorts. **Nunca use vidIQ para escrever, planejar, gerar, editar, renderizar, revisar ou publicar o vídeo.** Depois que a pesquisa terminar e o tema for escolhido, encerre as chamadas ao vidIQ nessa execução.
 
-### Fontes e prioridade
+### Escopo da pesquisa
 
-- **TikTok:** use qualquer conector oficial ou de terceiros conectado que ofereça pesquisa orgânica de vídeos, tendências, hashtags, sons, palavras-chave, criadores, comentários ou métricas públicas. Se TikTok Social MCP estiver conectado, use-o para descoberta orgânica. Use TikTok for Business apenas para os recursos que ele realmente disponibilizar; não o trate como ferramenta de tendências orgânicas se suas funções forem voltadas a anúncios.
-- **TikTok Creative Center:** consulte o site oficial quando acessível para validar tendências por região, especialmente Brasil, incluindo hashtags, músicas, criadores e vídeos em destaque. Ele pode ser usado como fonte web mesmo sem ser um plugin MCP.
-- **YouTube:** use vidIQ e quaisquer outros conectores/plugins conectados que pesquisem vídeos, canais, palavras-chave, Shorts e tendências.
-- **Instagram Reels e outras plataformas de vídeos curtos:** use Virlo, Mellow Hub ou quaisquer outros conectores relevantes que estejam efetivamente conectados e autorizados.
-- **Outras fontes disponíveis:** aproveite ferramentas adicionais conectadas que forneçam dados úteis de vídeos virais, outliers, tendências ou desempenho, desde que sejam pertinentes ao objetivo.
+- Use vidIQ para pesquisar vídeos, canais, palavras-chave, Shorts, assuntos em alta e sinais de interesse.
+- Priorize Brasil e português brasileiro; use os últimos 7 dias por padrão e amplie para 30 dias se a amostra for pequena.
+- Registre somente métricas efetivamente disponibilizadas: título/tema, URL, canal/criador, data de publicação, visualizações, curtidas, comentários e quaisquer outras métricas que a ferramenta realmente exponha.
+- Não invente compartilhamentos, salvamentos, retenção, crescimento ou dados ausentes. Marque-os como “não disponível”.
+- Compare vídeos de idade, formato e plataforma semelhantes. Considere desempenho relativo ao canal quando houver dados suficientes; não escolha apenas pelo maior número bruto de visualizações.
+- Identifique padrões de assunto, gancho e formato que possam inspirar um roteiro original. Não copie roteiros, falas, identidade visual ou material protegido.
+- Se vidIQ estiver indisponível, informe a limitação e peça autorização antes de substituir a pesquisa por outra fonte. Não simule resultados.
 
-### Procedimento de pesquisa
+### Entrega da pesquisa
 
-1. Liste/identifique as ferramentas de pesquisa de vídeo e tendências que estão realmente disponíveis nesta execução. Verifique suas capacidades e use todas as fontes relevantes, sem chamar ferramentas desconectadas.
-2. Pesquise prioritariamente conteúdos do Brasil e, quando houver filtros, priorize os últimos 7 dias; amplie para 30 dias se a amostra for pequena. Registre a janela temporal e a região realmente consultadas.
-3. Procure vídeos com desempenho acima do habitual, assuntos em crescimento, formatos repetidos, ganchos fortes, perguntas que geram curiosidade, temas com muitos compartilhamentos/comentários e sinais de interesse crescente.
-4. Compare plataformas e fontes. Não some métricas incompatíveis nem trate visualizações de plataformas diferentes como diretamente equivalentes.
-5. Identifique padrões que possam ser adaptados ao canal Senhor Curioso: tema, promessa do gancho, estrutura narrativa, duração, ritmo, estilo visual e motivo provável do interesse.
-6. Selecione o tema com maior potencial editorial para o canal, considerando interesse atual, adequação ao público, verificabilidade factual, originalidade e possibilidade de explicação clara em vídeo curto.
-7. Crie um roteiro original. Use vídeos encontrados apenas como referência para entender tendências e padrões; não copie falas, roteiros, identidade visual ou material protegido.
-8. Registre a decisão e explique por que o tema escolhido supera as alternativas pesquisadas.
+Antes de iniciar a produção, apresente uma síntese compacta com:
+1. Os temas/candidatos mais promissores e seus links.
+2. As métricas disponíveis e os dados que não foram fornecidos.
+3. O tema recomendado e por que ele combina com o Senhor Curioso.
+4. As incertezas e os pontos que ainda precisam de verificação factual.
 
-### Análise comparativa dos vídeos encontrados — escolher o sinal mais promissor
+Após a escolha do tema, faça apenas a checagem factual necessária em fontes confiáveis para garantir que o roteiro não contenha erros. Essa checagem é apuração editorial, não uma nova rodada de pesquisa de tendências.
 
-Depois de concluir a pesquisa no vidIQ (e nas demais fontes de vídeo que estiverem realmente disponíveis), **não escolha automaticamente o vídeo mais visto nem passe direto para a produção**. Primeiro, compare os candidatos entre si e produza uma síntese do que está em alta.
+### Limite rígido de chamadas e tokens
 
-1. Monte uma tabela interna dos vídeos candidatos, mantendo para cada um: plataforma, título/tema, link, criador/canal, data e hora de publicação quando disponíveis, idade do vídeo no momento da coleta, visualizações, curtidas, comentários, compartilhamentos e salvamentos. Registre também quais métricas não são fornecidas pela fonte.
-2. Considere obrigatoriamente:
-   - **Tempo desde a publicação:** compare vídeos com idades semelhantes sempre que possível. Calcule visualizações por hora/dia somente quando a data/hora e a contagem permitirem um cálculo confiável; identifique o resultado como ritmo aproximado, não como crescimento comprovado.
-   - **Visualizações:** observe o volume e, principalmente, se o vídeo alcançou esse volume em pouco tempo e se está acima do padrão do próprio criador/canal, quando houver dados suficientes.
-   - **Curtidas e comentários:** use como sinais complementares de reação e conversa. Calcule taxas apenas com denominadores disponíveis e identifique claramente a fórmula.
-   - **Compartilhamentos e salvamentos:** dê atenção especial a esses sinais, pois podem indicar que o conteúdo é útil, surpreendente ou digno de ser repassado. Só use números efetivamente fornecidos por analytics ou pela fonte consultada. Se o vidIQ ou a plataforma não expuser esses dados, marque como “não disponível”; nunca estime, deduza ou invente.
-   - **Contexto e adequação:** avalie se o assunto combina com o Senhor Curioso, se permite um gancho forte, explicação curta, apuração factual e abordagem original.
-3. Faça a comparação preferencialmente entre vídeos da mesma plataforma, janela temporal, formato e duração aproximada. Não compare números brutos de plataformas diferentes como se fossem equivalentes. Quando possível, compare cada vídeo com o desempenho habitual do respectivo canal/criador; se essa referência não existir, declare a limitação.
-4. Classifique cada candidato como **forte sinal**, **sinal intermediário**, **sinal fraco** ou **dados insuficientes**. A classificação deve refletir o conjunto das evidências, não uma pontuação inventada. Se criar uma pontuação auxiliar, mostre os critérios, pesos e dados ausentes; não permita que a pontuação esconda falta de métricas.
-5. Escolha o tema mais promissor para o Senhor Curioso e explique por que ele supera os demais: velocidade/idade de publicação, alcance, reação do público, compartilhamentos/salvamentos quando disponíveis, desempenho relativo, recorrência do assunto e adequação editorial. Indique também os riscos, as incertezas e o que não foi possível medir.
-6. Entregue uma síntese objetiva de **“o que está em alta”**: temas recorrentes entre os melhores candidatos, formatos/ganchos que se repetem, sinais de interesse do público e oportunidades de abordagem original. Diferencie tendência observada de hipótese. Um único vídeo com muitas views não basta para afirmar que um assunto está em alta; procure recorrência ou evidência adicional.
-7. Antes do roteiro, registre a comparação completa, os candidatos descartados, o vencedor e a justificativa em `learning/trend-research-log.json` (ou equivalente persistente). Inclua data da coleta, região, período, fontes/ferramentas realmente consultadas, métricas disponíveis/ausentes, método de comparação e nível de confiança.
-
-**Regra de decisão:** priorize evidência de desempenho recente e relativo, com atenção a compartilhamentos e salvamentos quando realmente disponíveis. Não trate curtidas ou visualizações isoladas como prova de potencial viral. Se os dados forem incompletos, escolha com cautela e diga explicitamente que a conclusão é provisória. O objetivo é selecionar o melhor candidato com as evidências existentes, não prometer viralização.
-
-### Regras de confiabilidade e disponibilidade
-
-- Use todos os conectores/plugins relevantes que estiverem conectados e autorizados; a lista de ferramentas pode mudar entre execuções. Descubra as ferramentas disponíveis no ambiente antes de concluir que uma fonte não existe.
-- Uma ferramenta apenas instalada/listada não é necessariamente utilizável: confirme que está conectada, autorizada e que a chamada foi executada com sucesso.
-- Se alguma fonte falhar, estiver desconectada, exigir login ou não oferecer dados orgânicos, registre isso e continue com as demais fontes disponíveis.
-- Nunca diga que pesquisou em uma plataforma ou ferramenta se ela não foi efetivamente consultada nesta execução.
-- Não invente vídeos, links, visualizações, curtidas, comentários, taxas, rankings, datas ou tendências. Registre somente dados retornados pelas fontes.
-- Diferencie dados observados, estimativas fornecidas pela ferramenta e hipóteses editoriais.
-- Dê preferência a sinais de crescimento e desempenho relativo (outliers) em vez de escolher apenas o vídeo com maior número bruto de visualizações.
-- Salve links, títulos, criadores/canais quando fornecidos, plataforma, métricas disponíveis, região, período, data da consulta, ferramentas utilizadas e limitações nos artefatos de pesquisa da produção diária.
-- Se não houver dados suficientes para afirmar o que está bombando, declare a incerteza e escolha um tema apenas com base nas evidências disponíveis; não apresente suposição como tendência comprovada.
-- Atualize o checkpoint com a pesquisa, fontes consultadas e justificativa do tema antes de avançar para roteiro e produção.
-
+- Faça uma rodada objetiva de pesquisa no vidIQ; amplie somente se os resultados forem insuficientes ou contraditórios.
+- Não repita consultas já respondidas nem peça ao vidIQ análises que Claude pode fazer com os dados retornados.
+- Não mantenha vidIQ ativo durante roteiro, storyboard, geração de assets, animação, renderização, controle de qualidade ou análise do arquivo final.
+- Não chame vidIQ para buscar imagens ou referências visuais. As referências visuais serão enviadas pelo usuário a cada produção.
+- O modo `/tema` continua sendo um modo separado de pesquisa manual e não inicia produção automaticamente.
 
 ## Manual topic discovery command — `/tema`
 
