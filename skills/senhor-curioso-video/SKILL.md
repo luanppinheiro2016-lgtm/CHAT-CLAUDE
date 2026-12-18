@@ -97,8 +97,7 @@ Após a escolha do tema, faça apenas a checagem factual necessária em fontes c
 ### Limite rígido de chamadas e tokens
 
 - Faça uma rodada objetiva de pesquisa no vidIQ; amplie somente se os resultados forem insuficientes ou contraditórios.
-- Não repita consultas já respondidas nem peça ao vidIQ análises que Claude pode fazer com os dados retornados.
-- Não mantenha vidIQ ativo durante roteiro, storyboard, geração de assets, animação, renderização, controle de qualidade ou análise do arquivo final.
+- Não repita consultas já respondidas nem peça ao vidIQ análises que Claude pode fazer com os dados retornados.- Não mantenha vidIQ ativo durante roteiro, storyboard, geração de assets, animação, renderização, controle de qualidade ou análise do arquivo final.
 - Não chame vidIQ para buscar imagens ou referências visuais. As referências visuais serão enviadas pelo usuário a cada produção.
 - O modo `/tema` continua sendo um modo separado de pesquisa manual e não inicia produção automaticamente.
 
@@ -159,6 +158,28 @@ Use 35 seconds as the channel's default, not as a rigid limit. Select the shorte
 
 Record the selected target duration and why it fits the topic in the script/production metadata. Estimate the spoken duration from the actual narration pace, then verify it against the generated audio. If the story is complete in 27 seconds, keep it at 27 seconds; do not add filler to reach 35. If it needs 45 seconds to be clear and satisfying, do not rush it just to fit 35.
 
+### Mandatory opening sequence — simultaneous visual + narrated hook, then rewind
+
+This opening sequence is **mandatory for every Senhor Curioso video**, including curiosity/science videos and history/story videos. The visual hook and narrated hook must happen at the same time; do not separate them into different opening stages.
+
+1. **Open on the hook scene:** Begin with a short, visually striking moment taken from the most intriguing, surprising, consequential, or emotionally charged part of the actual story. Show the action or result immediately; do not begin with a greeting, logo, channel introduction, or explanatory setup.
+2. **Narrate the matching hook simultaneously:** While that exact moment is on screen, deliver the opening line. The image and narration must communicate the same event or question, not two unrelated ideas.
+   - **Curiosity / science / facts:** The first spoken hook must be a compelling question, preferably a clear “O que aconteceria se...?” or “O que acontece se...?” construction when it fits the subject. Examples: “O que aconteceria se a Terra parasse de girar?”; “O que acontece se você ficar 30 dias sem dormir?”
+   - **History / true stories / event narratives:** The first spoken hook must be a concrete, surprising statement that opens a curiosity gap, rather than a generic question. Example: “Ele colocou 100 galinhas de uma só vez... mas não imaginava o que aconteceria!”
+3. **Rewind to the beginning:** Immediately after the combined visual-and-narrated hook, use a clear, brisk rewind/flashback transition (visual, sound, or both) to return to the earlier point where the story began. Make it obvious that the timeline has moved back.
+4. **Rebuild the story toward the hook:** Explain how the situation developed, using escalating beats and meaningful visual action. The opening scene should become an unanswered question the viewer wants resolved.
+5. **Return to and resolve the opening moment:** When the narrative reaches the point shown at the start, reconnect smoothly to that scene (or continue the same action from a new angle) and reveal the verified explanation, consequence, or outcome. The opening must be paid off; never leave it unexplained.
+
+**Production and editing requirements**
+- Plan the opening shot and opening narration as one synchronized hook beat in the script, storyboard, shot list, voice timeline, subtitles, and edit timeline.
+- The first shot must visually demonstrate the hook, not merely show the mascot speaking against an unrelated background. Senhor Curioso may appear in or react to the hook scene while preserving his exact canonical design.
+- Keep the hook brief and immediately understandable. For the default 35-second video, aim for approximately the first 0–3 seconds for the combined hook, then rewind; adjust proportionally for other durations without weakening the sequence.
+- The rewind must return to a genuinely earlier moment in the same story. Do not create a fake flashback or imply that an event happened when it did not.
+- Use the same event, setting, characters, and visual continuity when returning to the opening moment. Avoid a jarring mismatch between the previewed moment and its later payoff.
+- The hook may preview a later event, but it must not fabricate, exaggerate, or misrepresent what the verified story actually shows. For scientific hypotheticals, clearly present the scene as a hypothetical visualization rather than real footage.
+- Do not repeat the entire hook unnecessarily after the rewind. Build toward it, then reconnect and deliver the answer/payoff.
+- **Mandatory validation:** Before rendering, verify that (a) the visual and spoken hook occur simultaneously, (b) curiosity hooks are questions, (c) history/story hooks are surprising concrete statements, (d) the timeline clearly rewinds to the beginning, and (e) the narrative returns to and resolves the opening scene. If any condition is missing, revise the script and storyboard before production.
+
 ### 35-second narrative structure
 
 Use this as the default pacing blueprint only when the selected target is approximately 35 seconds. Adapt the timing proportionally for shorter or longer videos, preserving the same narrative logic (hook → context → development → payoff → close/CTA):
@@ -197,8 +218,7 @@ Use short character lines within the story whenever they naturally improve immer
 ### Scriptwriting rules that protect retention
 
 - Write the opening line first. It must create immediate interest in the actual subject, be specific, easy to understand on first hearing, and accurately represent what the video will deliver.
-- Prefer strong, concrete hooks such as an unexpected consequence, counterintuitive fact, intriguing “e se…?”, or a focused question. Avoid exaggerated claims, false urgency, misleading thumbnails, and clickbait that the story cannot substantiate.
-- Create a **curiosity gap**: raise one clear question early, then answer it progressively. Do not stack several unrelated mysteries.
+- Prefer strong, concrete hooks such as an unexpected consequence, counterintuitive fact, intriguing “e se…?”, or a focused question. Avoid exaggerated claims, false urgency, misleading thumbnails, and clickbait that the story cannot substantiate.- Create a **curiosity gap**: raise one clear question early, then answer it progressively. Do not stack several unrelated mysteries.
 - Use **open loops** sparingly: briefly introduce a meaningful unanswered point and resolve it before the ending. Never leave the central question unanswered just to force a follow.
 - Build escalation: each beat should make the story more surprising, more understandable, or more consequential than the previous beat.
 - Use short, conversational Brazilian Portuguese sentences that sound natural when spoken. Prefer active voice, concrete nouns, vivid comparisons, and one main idea per sentence.
@@ -297,8 +317,7 @@ The narration must be performed, not read flatly. **Choose the emotional deliver
   - **Surprised / amazed:** unexpected facts, reversals, and discoveries.
   - **Serious / authoritative:** important scientific, historical, or sensitive explanations.
   - **Whispered / intimate:** a deliberate suspense beat or confidential-feeling moment, only where intelligible.
-- Emotional delivery can change within one video. For example: begin with an intriguing, mysterious hook; become clearer and more energetic during the explanation; intensify at the reveal; then close with confident warmth.
-- Use natural Brazilian Portuguese prosody, expressive but intelligible articulation, intentional pauses, emphasis on key words, and pace variation. Do not shout, whisper, or exaggerate continuously.
+- Emotional delivery can change within one video. For example: begin with an intriguing, mysterious hook; become clearer and more energetic during the explanation; intensify at the reveal; then close with confident warmth.- Use natural Brazilian Portuguese prosody, expressive but intelligible articulation, intentional pauses, emphasis on key words, and pace variation. Do not shout, whisper, or exaggerate continuously.
 - Match emotion to meaning and factual context. Do not use comic anger, fear, or excitement in a way that trivializes serious subjects or misrepresents real events.
 - Translate the direction sheet into the controls the connected ElevenLabs model actually supports (for example, supported audio tags, text instructions, stability/style settings, or segment-level generation). Inspect current integration/model capabilities first; do not assume every model supports every tag or control.
 - If the selected model supports expressive tags or segment-level controls, use them appropriately and preserve the exact spoken words. If it does not, use supported settings or separate segment generation only when technically reliable. Never insert stage directions into the spoken text as if they were dialogue.
@@ -397,8 +416,7 @@ When an object is likely to appear in a video, research and document the details
 
 1. **Identity and silhouette:** what the object is, its typical shape, proportions, outline, scale, and distinctive features.
 2. **Parts and assembly:** its main components, how they connect, what is attached, hinged, joined, fastened, layered, or nested, and which parts move independently.
-3. **Materials and manufacture:** likely materials, how those materials are formed or processed, visible seams, joints, fasteners, edges, thickness, and construction details. Distinguish confirmed facts from plausible visual interpretation.
-4. **Surface and condition:** texture, grain, pores, fabric weave, metal finish, transparency, reflectivity, wear, dirt, damage, aging, and other details appropriate to the object's real use and age.
+3. **Materials and manufacture:** likely materials, how those materials are formed or processed, visible seams, joints, fasteners, edges, thickness, and construction details. Distinguish confirmed facts from plausible visual interpretation.4. **Surface and condition:** texture, grain, pores, fabric weave, metal finish, transparency, reflectivity, wear, dirt, damage, aging, and other details appropriate to the object's real use and age.
 5. **Function and mechanics:** what the object does, how it operates, moving parts, forces, balance, weight, flexibility, deformation, and cause-and-effect during use.
 6. **Scale and physical relationships:** size relative to people and nearby objects, contact points, support, center of mass where relevant, and how it rests, moves, opens, closes, bends, or interacts with its environment.
 7. **Animation requirements:** which parts should move, how they move, what must remain rigid, timing, inertia, collision, and constraints needed to avoid floating, clipping, or impossible motion.
@@ -497,7 +515,6 @@ The user's supplied Senhor Curioso image remains the canonical character referen
 For every scene and asset prompt, describe the subject and action, then explicitly request a style equivalent to:
 
 “Simple, clean, polished Cartoon 3D illustration; unmistakably animated cartoon, rounded friendly shapes, expressive readable character design, bright saturated colors, clean color areas, soft gentle 3D shading, subtle highlights and soft shadows, minimal secondary detail, uncluttered background, clear composition, professional family-friendly cartoon explainer aesthetic. Keep everything stylized and simple; absolutely no photorealism, no hyperrealistic CGI, no photographic textures, no realistic materials, no excessive detail.”
-
 Adapt the wording to the actual scene. Do not rely on the style phrase alone: specify which details must remain simple, what the viewer should notice first, and which background elements are essential.
 
 ### Visual approval gate
@@ -597,7 +614,6 @@ Claude must improve the Senhor Curioso production workflow using evidence from e
 ### Persistent learning records
 
 Maintain these records in the persistent project workspace:
-
 - `learning/visual-quality-log.md`: every visual defect found, its timestamp/frame, cause when known, correction, and whether the correction worked.
 - `learning/success-patterns.md`: successful scene compositions, character poses, object interactions, animation techniques, lighting, graphics, transitions, and prompt patterns worth reusing.
 - `learning/production-lessons.md`: lessons from scripts, narration, editing, rendering, technical failures, and publishing.
@@ -697,8 +713,7 @@ Whenever a new run starts:
 2. If there is an unfinished production for the current date, validate the saved artifacts and resume from the first incomplete or invalid stage.
 3. Reuse valid completed artifacts; do not repeat research, script writing, voice generation, or rendering when their outputs are already complete and valid.
 4. If an artifact is missing or invalid, rerun only the affected stage and any dependent stages.
-5. If no unfinished production exists, start a new daily production.
-6. Update the checkpoint after every stage and record each retry.
+5. If no unfinished production exists, start a new daily production.6. Update the checkpoint after every stage and record each retry.
 
 A scheduler/orchestrator must perform the retry or re-invocation. It may check for paused work on a configured interval and invoke the workflow again when execution capacity is available. The Skill itself cannot detect a plan reset, bypass a Claude usage limit, or autonomously resume a terminated Claude session.
 
@@ -797,119 +812,3 @@ The user explicitly approved the generated preview on 15 December 2026 as the ex
 - The result must look like a frame from a professionally rendered 3D animated educational video—not a flat illustration, 2D drawing, slideshow, photo montage, or static image with camera zoom.
 
 ### Composition and scene language
-
-Use the approved preview's visual grammar: presenter prominently staged in the foreground, actively presenting or interacting with a clear subject; the educational subject (for example, a globe or scientific object) has its own readable space; background props support the topic without clutter; strong color separation and depth keep the scene legible on a phone screen.
-
-Build scenes as real 3D animation shots. Characters should have rigged, articulated bodies and facial controls where the chosen pipeline supports them. Animate meaningful body actions, head and eye direction, facial expressions, hand gestures, and interactions with objects. Objects should move according to their physical role. Use actual 3D camera movement and parallax arising from a 3D scene, not merely a zoom applied to a still image.
-
-### Mascot identity — two references, two separate purposes
-
-1. **Original user-supplied Senhor Curioso image** remains the authoritative identity reference. Preserve the mascot's recognizable design and all defining features; do not invent a replacement or silently change his identity.
-2. **The user-approved generated preview from 15/12/2026** is the authoritative *style, rendering, lighting, color, composition, environment, and 3D animation-quality* reference.
-
-Do not confuse these roles. The approved preview demonstrates the desired rendering style and scene quality; it does not authorize changing the mascot's original identity. If a generated result changes the mascot, correct it using the original identity reference while retaining the approved preview's exact visual style.
-
-### Required visual prompt block
-
-Include this direction in every image, asset, scene, and video-generation brief (adapt only the subject-specific content; do not weaken the style):
-
-"Match the user's approved Senhor Curioso visual reference exactly in art direction: glossy vibrant polished stylized 3D cartoon animation; fully dimensional rounded characters and props; smooth refined surfaces with controlled glossy highlights; vivid saturated colors; deep rich blue environments with bright yellow, green, and contrasting accents where appropriate; soft cinematic/studio lighting, gentle fill, clear highlights, soft contact shadows, rich depth, and professional educational-animation composition. Stage the presenter prominently and let him actively interact with the subject. Every visible element must belong to the same coherent 3D animated world. This must look like a professionally rendered frame from a real 3D animated video, never like 2D artwork, a flat illustration, photorealism, a slideshow, or a still image with artificial zoom."
-
-### Negative constraints
-
-Never drift toward:
-- flat 2D illustration, vector art, hand-drawn cartoon, or paper-cutout visuals;
-- photorealism, hyperrealistic CGI, or live-action textures;
-- low-poly, voxel, blocky, primitive, unfinished, or placeholder geometry;
-- overly matte, dull, washed-out, desaturated, muddy, or dark visual treatment;
-- generic toy-like redesigns that alter the mascot;
-- unrelated art styles mixed between shots;
-- static-image sequences falsely described as real 3D animation.
-
-### Animation proof and quality gate
-
-A still preview can validate the look, but cannot prove that a video is animated. For every production, verify that the final video contains genuine temporal motion: character/body/face movement, object movement, environmental animation where relevant, and/or actual 3D camera movement in a coherent 3D scene. Do not claim real 3D animation if the pipeline only pans, zooms, or transitions between still images.
-
-Before approving any scene or final video, compare it against both references:
-- identity match against the original mascot reference;
-- style/render match against the user-approved 15/12/2026 preview;
-- 3D depth, model quality, lighting, color, and composition;
-- visible, meaningful motion in the rendered video.
-
-If either reference asset is unavailable to the generation/rendering environment, stop and report the missing asset. Do not pretend a textual description is an equivalent substitute.
-
-### Reference asset handling
-
-The approved preview generated on 15/12/2026 is available in the originating ChatGPT conversation as `bright_colorful_3d_cartoon_cgi_scene_in_a_kid_fri.png` (1672 × 941). It must be copied into the project repository as `skills/senhor-curioso-video/assets/approved-visual-reference.png` and attached/passed to visual-generation tools as a reference image. The original user-supplied mascot image must also be stored separately as the identity reference. Do not overwrite either reference. If the approved preview has not yet been copied into the repository/runtime, mark the reference-asset setup as BLOCKED rather than claiming it is installed.
-
-
-## Continuous learning from approved video references — visual style evolution
-
-The user wants Claude to become progressively better at reproducing the visual language of the reference videos and images supplied for Senhor Curioso. Treat this as a persistent, evidence-based learning loop for visual direction, not as permission to change the approved identity or style arbitrarily.
-
-### Reference intake and analysis
-
-- Whenever the user adds or approves a reference image, video, scene, frame, or rendered example, inspect it and record its repository path, filename, date, source/context, and whether it is an approved target, a useful example, or a rejected example.
-- For video references, inspect representative frames across the full duration (opening, middle, ending, and important transitions/actions); do not judge the whole video from its thumbnail or a single frame. When possible, inspect motion, camera movement, timing, transitions, character acting, object interaction, lighting changes, and scene continuity.
-- Analyze and describe observable visual properties: character proportions and acting, object design, geometry and silhouette, materials, surface finish, color palette, lighting, shadows, reflections, camera angle/lens/framing, depth, composition, backgrounds, motion, pacing, transitions, and visual effects.
-- Separate reusable style principles from subject-specific content. Learn how a ship, car, planet, room, or other subject is represented without copying the exact composition or treating the subject itself as a permanent style rule.
-- Distinguish direct observations from interpretation or uncertain inference. Never claim to have inspected motion, frames, or details that the available tools could not actually show.
-- Respect copyright: use references to learn general visual techniques and art direction; do not reproduce another creator's exact shots, models, artwork, characters, or distinctive protected compositions.
-
-### Persistent visual learning records
-
-Maintain these project files (create them if missing):
-
-- `learning/visual-reference-library.md`: human-readable catalog of approved, useful, and rejected references, with paths, dates, descriptions, and what each reference teaches.
-- `learning/visual-style-guide.md`: the current consolidated style guide, including stable rules, scene composition, character acting, modeling, materials, lighting, color, camera, animation, and negative constraints.
-- `learning/visual-style-observations.json`: structured observations with reference ID/path, date, category, observation, confidence, evidence/frame or timestamp, status (observed, inferred, uncertain), and whether the lesson is approved for reuse.
-- `learning/visual-experiments-log.md`: production comparisons, what changed, what improved or worsened, and the next controlled experiment.
-
-For each newly analyzed reference, add useful observations to the records and update the consolidated guide only when the evidence supports a reusable lesson. Preserve the history; do not silently erase earlier decisions.
-
-### Applying and improving the style
-
-- Before every new production, read the latest approved visual style guide and the reference library. Build a short style checklist for the specific video.
-- Use the latest user-approved reference as the strongest style authority, while preserving all earlier explicit constraints that remain compatible. If two approved references conflict, do not silently blend incompatible directions: identify the conflict and follow the most recent explicit approval for the relevant property, or ask the user when the intended direction is genuinely unclear.
-- The original mascot identity reference remains authoritative for the character's identity. Approved style references govern rendering, lighting, color, composition, environments, and animation quality. Never let style learning redesign the mascot.
-- Compare generated assets and rendered scenes against the approved references. Identify concrete differences (for example, proportions, gloss, color saturation, lighting, camera distance, movement quality, or background complexity), then make targeted corrections.
-- After rendering, inspect representative frames and motion from the actual final video. Record successful and unsuccessful results, the correction attempted, and whether the next render improved.
-- Prefer small, traceable improvements rather than changing many style variables at once. Promote a lesson to the permanent guide only when it is clearly supported by an approved reference or repeated successful results.
-- Keep the style consistent across the full video: mascot, props, vehicles, buildings, environments, graphics, and effects must look as if they belong to the same animated world.
-- Do not chase novelty or make the style progressively more complex just for the sake of change. The goal is increasing fidelity, consistency, polish, and storytelling clarity while staying faithful to the approved reference.
-
-### Learning and capability boundaries
-
-This is persistent project-level learning through reference analysis, stored observations, updated guides, reusable prompts, comparisons, and quality checks. It does not retrain Claude's underlying model weights or guarantee perfect visual imitation. Claude must explicitly read and apply the saved records on later runs. If reference files are inaccessible, state that limitation and do not claim the style-learning step was completed.
-
-## Mandatory user approval gate — lock the visual reference standard after each video
-
-After each complete video has been rendered and passed the technical and visual quality checks, Claude must show the finished video (or a playable preview/link if the environment cannot embed it) to the user and explicitly ask:
-
-**“O vídeo ficou fiel ao estilo das referências que você enviou? Posso usar este resultado como padrão visual para os próximos vídeos?”**
-
-This approval gate is required before treating the newly produced result as an approved style example.
-
-### If the user answers YES
-
-- Record the user's approval, date, video path, and the reference images/videos used in `learning/visual-reference-library.md` and `learning/visual-experiments-log.md`.
-- Mark the finished video as an **approved visual-standard example** in `learning/visual-style-observations.json`.
-- Extract the reusable visual rules demonstrated by the approved result (character acting, object modeling, materials, lighting, colors, camera, composition, animation, transitions, and scene continuity) and update `learning/visual-style-guide.md` when supported by evidence.
-- Use this approved result together with the original reference images/videos as the visual target for future productions. Apply the same standard consistently to subsequent videos; do not restart style exploration or drift away from it without a reason.
-- Preserve the mascot's canonical identity and all other explicit locked requirements. Approval of a video's visual style does not authorize redesigning the mascot.
-- Keep the original references and the approved result; do not overwrite or discard them.
-
-### If the user answers NO
-
-- Do not mark the result as approved and do not adopt it as the standard for future videos.
-- Ask what looks different or incorrect, using the comparison findings to offer concrete points (for example: character proportions/identity, object design, colors, gloss/materials, lighting, camera angle, scene composition, movement, pacing, or transitions).
-- Record the feedback as a rejected or needs-correction example, clearly separating the user's stated feedback from Claude's own observations.
-- Correct the relevant assets/scenes and render a revised version when feasible. Show the revised result and ask for approval again.
-- Do not silently treat silence, lack of response, or an ambiguous answer as approval.
-
-### Continuing standard
-
-- Once approved, the latest explicitly approved result becomes the working visual standard for future videos, alongside the source references and existing non-conflicting approved rules.
-- Ask for approval again after each newly completed video as requested, so the user can confirm that the standard is still being followed. A YES confirms the result and reinforces the current standard; it does not automatically authorize unrelated changes.
-- If the user supplies a new reference or requests a deliberate style change, analyze it and ask whether it should replace or supplement the current standard when that choice is not clear.
-- Never claim the user approved a result unless they explicitly answered yes.
